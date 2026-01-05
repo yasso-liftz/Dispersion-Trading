@@ -1,0 +1,683 @@
+2025-12-16 14:26:22,871 - INFO - Initializing signal generator...
+2025-12-16 14:26:22,879 - INFO - Connecting to IBKR...
+2025-12-16 14:26:22,917 - INFO - sent startApi
+2025-12-16 14:26:22,917 - INFO - REQUEST startApi {}
+2025-12-16 14:26:22,917 - INFO - SENDING startApi b'\x00\x00\x00\x0871\x002\x001\x00\x00'
+2025-12-16 14:26:22,918 - INFO - ANSWER connectAck {}
+2025-12-16 14:26:22,950 - INFO - ANSWER managedAccounts {'accountsList': 'DU9424599'}
+2025-12-16 14:26:24,919 - INFO - Successfully connected to IBKR
+2025-12-16 14:26:24,919 - INFO - Fetching IV data from IBKR...
+2025-12-16 14:26:24,919 - INFO - REQUEST reqMktData {'reqId': 1, 'contract': 1874658449056: 0,NDX,IND,,0.0,,,NASDAQ,,USD,,,False,,combo:, 'genericTickList': '106', 'snapshot': False, 'regulatorySnapshot': False, 'mktDataOptions': []}
+2025-12-16 14:26:24,920 - INFO - SENDING reqMktData b'\x00\x00\x0011\x0011\x001\x000\x00NDX\x00IND\x00\x000.0\x00\x00\x00NASDAQ\x00\x00USD\x00\x00\x000\x00106\x000\x000\x00\x00'
+2025-12-16 14:26:34,930 - INFO - REQUEST cancelMktData {'reqId': 1}
+2025-12-16 14:26:34,930 - INFO - SENDING cancelMktData b'\x00\x00\x00\x062\x002\x001\x00'
+2025-12-16 14:26:34,930 - WARNING - Could not fetch NDX IV
+2025-12-16 14:26:34,931 - ERROR - Cannot proceed without IV data
+2025-12-16 14:26:34,931 - INFO - disconnecting
+2025-12-16 14:26:34,931 - INFO - ANSWER connectionClosed {}
+2025-12-16 14:26:34,931 - INFO - Disconnected from IBKR
+2025-12-16 14:32:47,805 - INFO - Initializing signal generator...
+2025-12-16 14:32:47,813 - INFO - Connecting to IBKR...
+2025-12-16 14:32:47,821 - INFO - sent startApi
+2025-12-16 14:32:47,821 - INFO - REQUEST startApi {}
+2025-12-16 14:32:47,822 - INFO - SENDING startApi b'\x00\x00\x00\x0871\x002\x001\x00\x00'
+2025-12-16 14:32:47,822 - INFO - ANSWER connectAck {}
+2025-12-16 14:32:47,826 - INFO - ANSWER managedAccounts {'accountsList': 'DU9424599'}
+2025-12-16 14:32:49,823 - INFO - Successfully connected to IBKR
+2025-12-16 14:32:49,823 - INFO - Fetching IV data from IBKR...
+2025-12-16 14:32:49,823 - INFO - REQUEST reqMktData {'reqId': 1, 'contract': 1868494460240: 0,NDX,IND,,0.0,,,NASDAQ,,USD,,,False,,combo:, 'genericTickList': '106', 'snapshot': False, 'regulatorySnapshot': False, 'mktDataOptions': []}
+2025-12-16 14:32:49,823 - INFO - SENDING reqMktData b'\x00\x00\x0011\x0011\x001\x000\x00NDX\x00IND\x00\x000.0\x00\x00\x00NASDAQ\x00\x00USD\x00\x00\x000\x00106\x000\x000\x00\x00'
+2025-12-16 14:32:59,827 - INFO - REQUEST cancelMktData {'reqId': 1}
+2025-12-16 14:32:59,828 - INFO - SENDING cancelMktData b'\x00\x00\x00\x062\x002\x001\x00'
+2025-12-16 14:32:59,828 - WARNING - Could not fetch NDX IV
+2025-12-16 14:32:59,828 - ERROR - Cannot proceed without IV data
+2025-12-16 14:32:59,828 - INFO - disconnecting
+2025-12-16 14:32:59,828 - INFO - ANSWER connectionClosed {}
+2025-12-16 14:32:59,828 - INFO - Disconnected from IBKR
+2025-12-16 14:35:04,086 - INFO - Initializing signal generator...
+2025-12-16 14:35:04,096 - INFO - Connecting to IBKR...
+2025-12-16 14:35:04,100 - INFO - sent startApi
+2025-12-16 14:35:04,100 - INFO - REQUEST startApi {}
+2025-12-16 14:35:04,101 - INFO - SENDING startApi b'\x00\x00\x00\x0871\x002\x001\x00\x00'
+2025-12-16 14:35:04,101 - INFO - ANSWER connectAck {}
+2025-12-16 14:35:04,105 - INFO - ANSWER managedAccounts {'accountsList': 'DU9424599'}
+2025-12-16 14:35:06,101 - INFO - REQUEST reqMarketDataType {'marketDataType': 3}
+2025-12-16 14:35:06,102 - INFO - SENDING reqMarketDataType b'\x00\x00\x00\x0759\x001\x003\x00'
+2025-12-16 14:35:06,603 - INFO - Successfully connected to IBKR
+2025-12-16 14:35:06,603 - INFO - Fetching IV data from IBKR...
+2025-12-16 14:35:06,603 - INFO - REQUEST reqMarketDataType {'marketDataType': 3}
+2025-12-16 14:35:06,603 - INFO - SENDING reqMarketDataType b'\x00\x00\x00\x0759\x001\x003\x00'
+2025-12-16 14:35:06,603 - INFO - REQUEST reqMktData {'reqId': 1, 'contract': 2516661769552: 0,NDX,IND,,0.0,,,NASDAQ,,USD,,,False,,combo:, 'genericTickList': '106', 'snapshot': False, 'regulatorySnapshot': False, 'mktDataOptions': []}
+2025-12-16 14:35:06,603 - INFO - SENDING reqMktData b'\x00\x00\x0011\x0011\x001\x000\x00NDX\x00IND\x00\x000.0\x00\x00\x00NASDAQ\x00\x00USD\x00\x00\x000\x00106\x000\x000\x00\x00'
+2025-12-16 14:35:06,815 - INFO - ANSWER marketDataType {'reqId': 1, 'marketDataType': 3}
+2025-12-16 14:35:07,076 - INFO - ANSWER tickReqParams {'tickerId': 1, 'minTick': 0.01, 'bboExchange': '', 'snapshotPermissions': 0}
+2025-12-16 14:35:07,325 - INFO - ANSWER tickSize {'reqId': 1, 'tickType': 69, 'size': 0}
+2025-12-16 14:35:07,325 - INFO - ANSWER tickSize {'reqId': 1, 'tickType': 70, 'size': 0}
+2025-12-16 14:35:07,325 - INFO - ANSWER tickSize {'reqId': 1, 'tickType': 71, 'size': 0}
+2025-12-16 14:35:07,326 - INFO - ANSWER tickSize {'reqId': 1, 'tickType': 74, 'size': 0}
+2025-12-16 14:35:07,327 - INFO - REQUEST cancelMktData {'reqId': 1}
+2025-12-16 14:35:07,327 - INFO - SENDING cancelMktData b'\x00\x00\x00\x062\x002\x001\x00'
+2025-12-16 14:35:07,327 - INFO - REQUEST reqMarketDataType {'marketDataType': 3}
+2025-12-16 14:35:07,328 - INFO - SENDING reqMarketDataType b'\x00\x00\x00\x0759\x001\x003\x00'
+2025-12-16 14:35:07,328 - INFO - REQUEST reqMktData {'reqId': 2, 'contract': 2516661558864: 0,VIX,IND,,0.0,,,CBOE,,USD,,,False,,combo:, 'genericTickList': '', 'snapshot': False, 'regulatorySnapshot': False, 'mktDataOptions': []}
+2025-12-16 14:35:07,328 - INFO - SENDING reqMktData b'\x00\x00\x00,1\x0011\x002\x000\x00VIX\x00IND\x00\x000.0\x00\x00\x00CBOE\x00\x00USD\x00\x00\x000\x00\x000\x000\x00\x00'
+2025-12-16 14:35:07,960 - INFO - ANSWER marketDataType {'reqId': 2, 'marketDataType': 3}
+2025-12-16 14:35:08,209 - INFO - ANSWER tickReqParams {'tickerId': 2, 'minTick': 0.01, 'bboExchange': '', 'snapshotPermissions': 0}
+2025-12-16 14:35:08,453 - INFO - ANSWER tickSize {'reqId': 2, 'tickType': 69, 'size': 0}
+2025-12-16 14:35:08,453 - INFO - ANSWER tickSize {'reqId': 2, 'tickType': 70, 'size': 0}
+2025-12-16 14:35:08,453 - INFO - ANSWER tickSize {'reqId': 2, 'tickType': 71, 'size': 1}
+2025-12-16 14:35:08,453 - INFO - ANSWER tickString {'reqId': 2, 'tickType': 88, 'value': '1765880386'}
+2025-12-16 14:35:08,453 - INFO - ANSWER tickSize {'reqId': 2, 'tickType': 74, 'size': 501}
+2025-12-16 14:35:17,329 - INFO - REQUEST cancelMktData {'reqId': 2}
+2025-12-16 14:35:17,329 - INFO - SENDING cancelMktData b'\x00\x00\x00\x062\x002\x002\x00'
+2025-12-16 14:35:17,329 - INFO - Index IV: 16.50%
+2025-12-16 14:35:17,329 - INFO - REQUEST reqMarketDataType {'marketDataType': 3}
+2025-12-16 14:35:17,329 - INFO - SENDING reqMarketDataType b'\x00\x00\x00\x0759\x001\x003\x00'
+2025-12-16 14:35:17,330 - INFO - REQUEST reqMktData {'reqId': 3, 'contract': 2516661558864: 0,NVDA,STK,,0.0,,,SMART,,USD,,,False,,combo:, 'genericTickList': '106', 'snapshot': False, 'regulatorySnapshot': False, 'mktDataOptions': []}
+2025-12-16 14:35:17,330 - INFO - SENDING reqMktData b'\x00\x00\x0011\x0011\x003\x000\x00NVDA\x00STK\x00\x000.0\x00\x00\x00SMART\x00\x00USD\x00\x00\x000\x00106\x000\x000\x00\x00'
+2025-12-16 14:35:18,110 - INFO - ANSWER tickReqParams {'tickerId': 3, 'minTick': 0.01, 'bboExchange': '9c0001', 'snapshotPermissions': 4}
+2025-12-16 14:35:18,111 - INFO - ANSWER marketDataType {'reqId': 3, 'marketDataType': 3}
+2025-12-16 14:35:18,325 - INFO - REQUEST cancelMktData {'reqId': 3}
+2025-12-16 14:35:18,325 - INFO - SENDING cancelMktData b'\x00\x00\x00\x062\x002\x003\x00'
+2025-12-16 14:35:18,826 - INFO - REQUEST reqMarketDataType {'marketDataType': 3}
+2025-12-16 14:35:18,827 - INFO - SENDING reqMarketDataType b'\x00\x00\x00\x0759\x001\x003\x00'
+2025-12-16 14:35:18,827 - INFO - REQUEST reqMktData {'reqId': 4, 'contract': 2516662010240: 0,AAPL,STK,,0.0,,,SMART,,USD,,,False,,combo:, 'genericTickList': '106', 'snapshot': False, 'regulatorySnapshot': False, 'mktDataOptions': []}
+2025-12-16 14:35:18,827 - INFO - SENDING reqMktData b'\x00\x00\x0011\x0011\x004\x000\x00AAPL\x00STK\x00\x000.0\x00\x00\x00SMART\x00\x00USD\x00\x00\x000\x00106\x000\x000\x00\x00'
+2025-12-16 14:35:19,449 - INFO - ANSWER tickReqParams {'tickerId': 4, 'minTick': 0.01, 'bboExchange': '9c0001', 'snapshotPermissions': 4}
+2025-12-16 14:35:19,449 - INFO - ANSWER marketDataType {'reqId': 4, 'marketDataType': 3}
+2025-12-16 14:35:19,916 - INFO - ANSWER tickSize {'reqId': 4, 'tickType': 69, 'size': 1}
+2025-12-16 14:35:19,916 - INFO - ANSWER tickSize {'reqId': 4, 'tickType': 70, 'size': 1}
+2025-12-16 14:35:19,917 - INFO - REQUEST cancelMktData {'reqId': 4}
+2025-12-16 14:35:19,917 - INFO - ANSWER tickSize {'reqId': 4, 'tickType': 71, 'size': 1}
+2025-12-16 14:35:19,917 - INFO - SENDING cancelMktData b'\x00\x00\x00\x062\x002\x004\x00'
+2025-12-16 14:35:19,917 - INFO - ANSWER tickString {'reqId': 4, 'tickType': 88, 'value': '1765880308'}
+2025-12-16 14:35:19,918 - INFO - ANSWER tickSize {'reqId': 4, 'tickType': 74, 'size': 257}
+2025-12-16 14:35:19,918 - INFO - ANSWER tickSize {'reqId': 4, 'tickType': 69, 'size': 5}
+2025-12-16 14:35:19,918 - INFO - ANSWER tickSize {'reqId': 4, 'tickType': 70, 'size': 1}
+2025-12-16 14:35:20,419 - INFO - REQUEST reqMarketDataType {'marketDataType': 3}
+2025-12-16 14:35:20,419 - INFO - SENDING reqMarketDataType b'\x00\x00\x00\x0759\x001\x003\x00'
+2025-12-16 14:35:20,419 - INFO - REQUEST reqMktData {'reqId': 5, 'contract': 2516662010240: 0,GOOGL,STK,,0.0,,,SMART,,USD,,,False,,combo:, 'genericTickList': '106', 'snapshot': False, 'regulatorySnapshot': False, 'mktDataOptions': []}
+2025-12-16 14:35:20,419 - INFO - SENDING reqMktData b'\x00\x00\x0021\x0011\x005\x000\x00GOOGL\x00STK\x00\x000.0\x00\x00\x00SMART\x00\x00USD\x00\x00\x000\x00106\x000\x000\x00\x00'
+2025-12-16 14:35:20,951 - INFO - ANSWER marketDataType {'reqId': 5, 'marketDataType': 3}
+2025-12-16 14:35:21,201 - INFO - ANSWER tickReqParams {'tickerId': 5, 'minTick': 0.0, 'bboExchange': '9c0001', 'snapshotPermissions': 4}
+2025-12-16 14:35:21,202 - INFO - REQUEST cancelMktData {'reqId': 5}
+2025-12-16 14:35:21,202 - INFO - SENDING cancelMktData b'\x00\x00\x00\x062\x002\x005\x00'
+2025-12-16 14:35:21,703 - INFO - REQUEST reqMarketDataType {'marketDataType': 3}
+2025-12-16 14:35:21,703 - INFO - SENDING reqMarketDataType b'\x00\x00\x00\x0759\x001\x003\x00'
+2025-12-16 14:35:21,704 - INFO - REQUEST reqMktData {'reqId': 6, 'contract': 2516661523888: 0,GOOG,STK,,0.0,,,SMART,,USD,,,False,,combo:, 'genericTickList': '106', 'snapshot': False, 'regulatorySnapshot': False, 'mktDataOptions': []}
+2025-12-16 14:35:21,704 - INFO - SENDING reqMktData b'\x00\x00\x0011\x0011\x006\x000\x00GOOG\x00STK\x00\x000.0\x00\x00\x00SMART\x00\x00USD\x00\x00\x000\x00106\x000\x000\x00\x00'
+2025-12-16 14:35:22,612 - INFO - ANSWER marketDataType {'reqId': 6, 'marketDataType': 3}
+2025-12-16 14:35:22,616 - INFO - ANSWER tickReqParams {'tickerId': 6, 'minTick': 0.0, 'bboExchange': '9c0001', 'snapshotPermissions': 4}
+2025-12-16 14:35:22,616 - INFO - REQUEST cancelMktData {'reqId': 6}
+2025-12-16 14:35:22,616 - INFO - SENDING cancelMktData b'\x00\x00\x00\x062\x002\x006\x00'
+2025-12-16 14:35:23,117 - INFO - REQUEST reqMarketDataType {'marketDataType': 3}
+2025-12-16 14:35:23,117 - INFO - SENDING reqMarketDataType b'\x00\x00\x00\x0759\x001\x003\x00'
+2025-12-16 14:35:23,117 - INFO - REQUEST reqMktData {'reqId': 7, 'contract': 2516661042944: 0,MSFT,STK,,0.0,,,SMART,,USD,,,False,,combo:, 'genericTickList': '106', 'snapshot': False, 'regulatorySnapshot': False, 'mktDataOptions': []}
+2025-12-16 14:35:23,118 - INFO - SENDING reqMktData b'\x00\x00\x0011\x0011\x007\x000\x00MSFT\x00STK\x00\x000.0\x00\x00\x00SMART\x00\x00USD\x00\x00\x000\x00106\x000\x000\x00\x00'
+2025-12-16 14:35:23,860 - INFO - ANSWER tickReqParams {'tickerId': 7, 'minTick': 0.01, 'bboExchange': '9c0001', 'snapshotPermissions': 4}
+2025-12-16 14:35:23,860 - INFO - ANSWER marketDataType {'reqId': 7, 'marketDataType': 3}
+2025-12-16 14:35:24,353 - INFO - ANSWER tickSize {'reqId': 7, 'tickType': 69, 'size': 1}
+2025-12-16 14:35:24,353 - INFO - ANSWER tickSize {'reqId': 7, 'tickType': 70, 'size': 1}
+2025-12-16 14:35:24,354 - INFO - REQUEST cancelMktData {'reqId': 7}
+2025-12-16 14:35:24,354 - INFO - ANSWER tickSize {'reqId': 7, 'tickType': 74, 'size': 293}
+2025-12-16 14:35:24,355 - INFO - SENDING cancelMktData b'\x00\x00\x00\x062\x002\x007\x00'
+2025-12-16 14:35:24,355 - INFO - ANSWER tickSize {'reqId': 7, 'tickType': 71, 'size': 8}
+2025-12-16 14:35:24,356 - INFO - ANSWER tickString {'reqId': 7, 'tickType': 88, 'value': '1765879976'}
+2025-12-16 14:35:24,356 - INFO - ANSWER tickSize {'reqId': 7, 'tickType': 69, 'size': 2}
+2025-12-16 14:35:24,356 - INFO - ANSWER tickSize {'reqId': 7, 'tickType': 70, 'size': 2}
+2025-12-16 14:35:24,856 - INFO - REQUEST reqMarketDataType {'marketDataType': 3}
+2025-12-16 14:35:24,856 - INFO - SENDING reqMarketDataType b'\x00\x00\x00\x0759\x001\x003\x00'
+2025-12-16 14:35:24,857 - INFO - REQUEST reqMktData {'reqId': 8, 'contract': 2516661042944: 0,AMZN,STK,,0.0,,,SMART,,USD,,,False,,combo:, 'genericTickList': '106', 'snapshot': False, 'regulatorySnapshot': False, 'mktDataOptions': []}
+2025-12-16 14:35:24,857 - INFO - SENDING reqMktData b'\x00\x00\x0011\x0011\x008\x000\x00AMZN\x00STK\x00\x000.0\x00\x00\x00SMART\x00\x00USD\x00\x00\x000\x00106\x000\x000\x00\x00'
+2025-12-16 14:35:25,392 - INFO - ANSWER tickReqParams {'tickerId': 8, 'minTick': 0.01, 'bboExchange': '9c0001', 'snapshotPermissions': 4}
+2025-12-16 14:35:25,393 - INFO - ANSWER marketDataType {'reqId': 8, 'marketDataType': 3}
+2025-12-16 14:35:25,910 - INFO - ANSWER tickSize {'reqId': 8, 'tickType': 69, 'size': 1}
+2025-12-16 14:35:25,911 - INFO - ANSWER tickSize {'reqId': 8, 'tickType': 70, 'size': 1}
+2025-12-16 14:35:25,911 - INFO - REQUEST cancelMktData {'reqId': 8}
+2025-12-16 14:35:25,911 - INFO - SENDING cancelMktData b'\x00\x00\x00\x062\x002\x008\x00'
+2025-12-16 14:35:25,911 - INFO - ANSWER tickSize {'reqId': 8, 'tickType': 74, 'size': 301}
+2025-12-16 14:35:25,911 - INFO - ANSWER tickSize {'reqId': 8, 'tickType': 71, 'size': 7}
+2025-12-16 14:35:25,911 - INFO - ANSWER tickString {'reqId': 8, 'tickType': 88, 'value': '1765880413'}
+2025-12-16 14:35:25,911 - INFO - ANSWER tickSize {'reqId': 8, 'tickType': 69, 'size': 1}
+2025-12-16 14:35:25,911 - INFO - ANSWER tickSize {'reqId': 8, 'tickType': 70, 'size': 1}
+2025-12-16 14:35:26,412 - INFO - REQUEST reqMarketDataType {'marketDataType': 3}
+2025-12-16 14:35:26,412 - INFO - SENDING reqMarketDataType b'\x00\x00\x00\x0759\x001\x003\x00'
+2025-12-16 14:35:26,412 - INFO - REQUEST reqMktData {'reqId': 9, 'contract': 2516661734480: 0,META,STK,,0.0,,,SMART,,USD,,,False,,combo:, 'genericTickList': '106', 'snapshot': False, 'regulatorySnapshot': False, 'mktDataOptions': []}
+2025-12-16 14:35:26,412 - INFO - SENDING reqMktData b'\x00\x00\x0011\x0011\x009\x000\x00META\x00STK\x00\x000.0\x00\x00\x00SMART\x00\x00USD\x00\x00\x000\x00106\x000\x000\x00\x00'
+2025-12-16 14:35:26,992 - INFO - ANSWER tickReqParams {'tickerId': 9, 'minTick': 0.01, 'bboExchange': '9c0001', 'snapshotPermissions': 4}
+2025-12-16 14:35:26,992 - INFO - ANSWER marketDataType {'reqId': 9, 'marketDataType': 3}
+2025-12-16 14:35:27,450 - INFO - ANSWER tickSize {'reqId': 9, 'tickType': 69, 'size': 1}
+2025-12-16 14:35:27,451 - INFO - ANSWER tickSize {'reqId': 9, 'tickType': 70, 'size': 1}
+2025-12-16 14:35:27,451 - INFO - REQUEST cancelMktData {'reqId': 9}
+2025-12-16 14:35:27,451 - INFO - ANSWER tickSize {'reqId': 9, 'tickType': 71, 'size': 2}
+2025-12-16 14:35:27,451 - INFO - SENDING cancelMktData b'\x00\x00\x00\x062\x002\x009\x00'
+2025-12-16 14:35:27,451 - INFO - ANSWER tickString {'reqId': 9, 'tickType': 88, 'value': '1765880268'}
+2025-12-16 14:35:27,451 - INFO - ANSWER tickSize {'reqId': 9, 'tickType': 74, 'size': 301}
+2025-12-16 14:35:27,451 - INFO - ANSWER tickSize {'reqId': 9, 'tickType': 69, 'size': 1}
+2025-12-16 14:35:27,451 - INFO - ANSWER tickSize {'reqId': 9, 'tickType': 70, 'size': 1}
+2025-12-16 14:35:27,952 - INFO - REQUEST reqMarketDataType {'marketDataType': 3}
+2025-12-16 14:35:27,952 - INFO - SENDING reqMarketDataType b'\x00\x00\x00\x0759\x001\x003\x00'
+2025-12-16 14:35:27,953 - INFO - REQUEST reqMktData {'reqId': 10, 'contract': 2516661734480: 0,AVGO,STK,,0.0,,,SMART,,USD,,,False,,combo:, 'genericTickList': '106', 'snapshot': False, 'regulatorySnapshot': False, 'mktDataOptions': []}
+2025-12-16 14:35:27,953 - INFO - SENDING reqMktData b'\x00\x00\x0021\x0011\x0010\x000\x00AVGO\x00STK\x00\x000.0\x00\x00\x00SMART\x00\x00USD\x00\x00\x000\x00106\x000\x000\x00\x00'
+2025-12-16 14:35:28,494 - INFO - ANSWER marketDataType {'reqId': 10, 'marketDataType': 3}
+2025-12-16 14:35:28,998 - INFO - ANSWER tickReqParams {'tickerId': 10, 'minTick': 0.01, 'bboExchange': '9c0001', 'snapshotPermissions': 4}
+2025-12-16 14:35:28,999 - INFO - REQUEST cancelMktData {'reqId': 10}
+2025-12-16 14:35:29,000 - INFO - SENDING cancelMktData b'\x00\x00\x00\x072\x002\x0010\x00'
+2025-12-16 14:35:29,000 - INFO - ANSWER tickSize {'reqId': 10, 'tickType': 71, 'size': 2}
+2025-12-16 14:35:29,000 - INFO - ANSWER tickString {'reqId': 10, 'tickType': 88, 'value': '1765880357'}
+2025-12-16 14:35:29,000 - INFO - ANSWER tickSize {'reqId': 10, 'tickType': 74, 'size': 1813}
+2025-12-16 14:35:29,001 - INFO - ANSWER tickSize {'reqId': 10, 'tickType': 69, 'size': 1}
+2025-12-16 14:35:29,001 - INFO - ANSWER tickSize {'reqId': 10, 'tickType': 70, 'size': 2}
+2025-12-16 14:35:29,501 - INFO - REQUEST reqMarketDataType {'marketDataType': 3}
+2025-12-16 14:35:29,502 - INFO - SENDING reqMarketDataType b'\x00\x00\x00\x0759\x001\x003\x00'
+2025-12-16 14:35:29,503 - INFO - REQUEST reqMktData {'reqId': 11, 'contract': 2516661782480: 0,TSLA,STK,,0.0,,,SMART,,USD,,,False,,combo:, 'genericTickList': '106', 'snapshot': False, 'regulatorySnapshot': False, 'mktDataOptions': []}
+2025-12-16 14:35:29,503 - INFO - SENDING reqMktData b'\x00\x00\x0021\x0011\x0011\x000\x00TSLA\x00STK\x00\x000.0\x00\x00\x00SMART\x00\x00USD\x00\x00\x000\x00106\x000\x000\x00\x00'
+2025-12-16 14:35:30,158 - INFO - ANSWER tickReqParams {'tickerId': 11, 'minTick': 0.01, 'bboExchange': '9c0001', 'snapshotPermissions': 4}
+2025-12-16 14:35:30,158 - INFO - ANSWER marketDataType {'reqId': 11, 'marketDataType': 3}
+2025-12-16 14:35:30,617 - INFO - ANSWER tickSize {'reqId': 11, 'tickType': 69, 'size': 1}
+2025-12-16 14:35:30,618 - INFO - ANSWER tickSize {'reqId': 11, 'tickType': 70, 'size': 1}
+2025-12-16 14:35:30,618 - INFO - ANSWER tickSize {'reqId': 11, 'tickType': 74, 'size': 4933}
+2025-12-16 14:35:30,619 - INFO - REQUEST cancelMktData {'reqId': 11}
+2025-12-16 14:35:30,619 - INFO - ANSWER tickSize {'reqId': 11, 'tickType': 71, 'size': 2}
+2025-12-16 14:35:30,619 - INFO - SENDING cancelMktData b'\x00\x00\x00\x072\x002\x0011\x00'
+2025-12-16 14:35:30,620 - INFO - ANSWER tickString {'reqId': 11, 'tickType': 88, 'value': '1765880407'}
+2025-12-16 14:35:30,620 - INFO - ANSWER tickSize {'reqId': 11, 'tickType': 69, 'size': 1}
+2025-12-16 14:35:30,620 - INFO - ANSWER tickSize {'reqId': 11, 'tickType': 70, 'size': 1}
+2025-12-16 14:35:31,121 - INFO - REQUEST reqMarketDataType {'marketDataType': 3}
+2025-12-16 14:35:31,121 - INFO - SENDING reqMarketDataType b'\x00\x00\x00\x0759\x001\x003\x00'
+2025-12-16 14:35:31,121 - INFO - REQUEST reqMktData {'reqId': 12, 'contract': 2516661782240: 0,NFLX,STK,,0.0,,,SMART,,USD,,,False,,combo:, 'genericTickList': '106', 'snapshot': False, 'regulatorySnapshot': False, 'mktDataOptions': []}
+2025-12-16 14:35:31,121 - INFO - SENDING reqMktData b'\x00\x00\x0021\x0011\x0012\x000\x00NFLX\x00STK\x00\x000.0\x00\x00\x00SMART\x00\x00USD\x00\x00\x000\x00106\x000\x000\x00\x00'
+2025-12-16 14:35:31,660 - INFO - ANSWER marketDataType {'reqId': 12, 'marketDataType': 3}
+2025-12-16 14:35:32,160 - INFO - ANSWER tickReqParams {'tickerId': 12, 'minTick': 0.01, 'bboExchange': '9c0001', 'snapshotPermissions': 4}
+2025-12-16 14:35:32,161 - INFO - REQUEST cancelMktData {'reqId': 12}
+2025-12-16 14:35:32,161 - INFO - ANSWER tickSize {'reqId': 12, 'tickType': 69, 'size': 2}
+2025-12-16 14:35:32,161 - INFO - SENDING cancelMktData b'\x00\x00\x00\x072\x002\x0012\x00'
+2025-12-16 14:35:32,161 - INFO - ANSWER tickSize {'reqId': 12, 'tickType': 70, 'size': 2}
+2025-12-16 14:35:32,162 - INFO - ANSWER tickSize {'reqId': 12, 'tickType': 71, 'size': 1}
+2025-12-16 14:35:32,162 - INFO - ANSWER tickString {'reqId': 12, 'tickType': 88, 'value': '1765880415'}
+2025-12-16 14:35:32,162 - INFO - ANSWER tickSize {'reqId': 12, 'tickType': 74, 'size': 5862}
+2025-12-16 14:35:32,662 - INFO - REQUEST reqMarketDataType {'marketDataType': 3}
+2025-12-16 14:35:32,663 - INFO - SENDING reqMarketDataType b'\x00\x00\x00\x0759\x001\x003\x00'
+2025-12-16 14:35:32,663 - INFO - REQUEST reqMktData {'reqId': 13, 'contract': 2516661781280: 0,ASML,STK,,0.0,,,SMART,,USD,,,False,,combo:, 'genericTickList': '106', 'snapshot': False, 'regulatorySnapshot': False, 'mktDataOptions': []}
+2025-12-16 14:35:32,663 - INFO - SENDING reqMktData b'\x00\x00\x0021\x0011\x0013\x000\x00ASML\x00STK\x00\x000.0\x00\x00\x00SMART\x00\x00USD\x00\x00\x000\x00106\x000\x000\x00\x00'
+2025-12-16 14:35:33,356 - INFO - ANSWER marketDataType {'reqId': 13, 'marketDataType': 3}
+2025-12-16 14:35:33,851 - INFO - ANSWER tickReqParams {'tickerId': 13, 'minTick': 0.01, 'bboExchange': '9c0001', 'snapshotPermissions': 4}
+2025-12-16 14:35:33,851 - INFO - REQUEST cancelMktData {'reqId': 13}
+2025-12-16 14:35:33,851 - INFO - SENDING cancelMktData b'\x00\x00\x00\x072\x002\x0013\x00'
+2025-12-16 14:35:33,852 - INFO - ANSWER tickSize {'reqId': 13, 'tickType': 69, 'size': 1}
+2025-12-16 14:35:33,852 - INFO - ANSWER tickSize {'reqId': 13, 'tickType': 70, 'size': 2}
+2025-12-16 14:35:33,852 - INFO - ANSWER tickSize {'reqId': 13, 'tickType': 71, 'size': 1}
+2025-12-16 14:35:33,852 - INFO - ANSWER tickString {'reqId': 13, 'tickType': 88, 'value': '1765880362'}
+2025-12-16 14:35:33,852 - INFO - ANSWER tickSize {'reqId': 13, 'tickType': 74, 'size': 57}
+2025-12-16 14:35:34,352 - INFO - REQUEST reqMarketDataType {'marketDataType': 3}
+2025-12-16 14:35:34,353 - INFO - SENDING reqMarketDataType b'\x00\x00\x00\x0759\x001\x003\x00'
+2025-12-16 14:35:34,353 - INFO - REQUEST reqMktData {'reqId': 14, 'contract': 2516661781280: 0,COST,STK,,0.0,,,SMART,,USD,,,False,,combo:, 'genericTickList': '106', 'snapshot': False, 'regulatorySnapshot': False, 'mktDataOptions': []}
+2025-12-16 14:35:34,354 - INFO - SENDING reqMktData b'\x00\x00\x0021\x0011\x0014\x000\x00COST\x00STK\x00\x000.0\x00\x00\x00SMART\x00\x00USD\x00\x00\x000\x00106\x000\x000\x00\x00'
+2025-12-16 14:35:35,100 - INFO - ANSWER marketDataType {'reqId': 14, 'marketDataType': 3}
+2025-12-16 14:35:35,309 - INFO - ANSWER tickReqParams {'tickerId': 14, 'minTick': 0.0, 'bboExchange': '9c0001', 'snapshotPermissions': 4}
+2025-12-16 14:35:35,310 - INFO - REQUEST cancelMktData {'reqId': 14}
+2025-12-16 14:35:35,310 - INFO - SENDING cancelMktData b'\x00\x00\x00\x072\x002\x0014\x00'
+2025-12-16 14:35:35,810 - INFO - REQUEST reqMarketDataType {'marketDataType': 3}
+2025-12-16 14:35:35,810 - INFO - SENDING reqMarketDataType b'\x00\x00\x00\x0759\x001\x003\x00'
+2025-12-16 14:35:35,811 - INFO - REQUEST reqMktData {'reqId': 15, 'contract': 2516661781280: 0,AMD,STK,,0.0,,,SMART,,USD,,,False,,combo:, 'genericTickList': '106', 'snapshot': False, 'regulatorySnapshot': False, 'mktDataOptions': []}
+2025-12-16 14:35:35,811 - INFO - SENDING reqMktData b'\x00\x00\x0011\x0011\x0015\x000\x00AMD\x00STK\x00\x000.0\x00\x00\x00SMART\x00\x00USD\x00\x00\x000\x00106\x000\x000\x00\x00'
+2025-12-16 14:35:36,354 - INFO - ANSWER marketDataType {'reqId': 15, 'marketDataType': 3}
+2025-12-16 14:35:37,018 - INFO - ANSWER tickReqParams {'tickerId': 15, 'minTick': 0.01, 'bboExchange': '9c0001', 'snapshotPermissions': 4}
+2025-12-16 14:35:37,019 - INFO - REQUEST cancelMktData {'reqId': 15}
+2025-12-16 14:35:37,019 - INFO - ANSWER tickSize {'reqId': 15, 'tickType': 69, 'size': 1}
+2025-12-16 14:35:37,019 - INFO - SENDING cancelMktData b'\x00\x00\x00\x072\x002\x0015\x00'
+2025-12-16 14:35:37,020 - INFO - ANSWER tickSize {'reqId': 15, 'tickType': 70, 'size': 1}
+2025-12-16 14:35:37,020 - INFO - ANSWER tickSize {'reqId': 15, 'tickType': 74, 'size': 490}
+2025-12-16 14:35:37,020 - INFO - ANSWER tickSize {'reqId': 15, 'tickType': 71, 'size': 2}
+2025-12-16 14:35:37,021 - INFO - ANSWER tickString {'reqId': 15, 'tickType': 88, 'value': '1765880415'}
+2025-12-16 14:35:37,521 - INFO - REQUEST reqMarketDataType {'marketDataType': 3}
+2025-12-16 14:35:37,521 - INFO - SENDING reqMarketDataType b'\x00\x00\x00\x0759\x001\x003\x00'
+2025-12-16 14:35:37,522 - INFO - REQUEST reqMktData {'reqId': 16, 'contract': 2516661782000: 0,CSCO,STK,,0.0,,,SMART,,USD,,,False,,combo:, 'genericTickList': '106', 'snapshot': False, 'regulatorySnapshot': False, 'mktDataOptions': []}
+2025-12-16 14:35:37,523 - INFO - SENDING reqMktData b'\x00\x00\x0021\x0011\x0016\x000\x00CSCO\x00STK\x00\x000.0\x00\x00\x00SMART\x00\x00USD\x00\x00\x000\x00106\x000\x000\x00\x00'
+2025-12-16 14:35:38,064 - INFO - ANSWER marketDataType {'reqId': 16, 'marketDataType': 3}
+2025-12-16 14:35:38,564 - INFO - ANSWER tickReqParams {'tickerId': 16, 'minTick': 0.01, 'bboExchange': '9c0001', 'snapshotPermissions': 4}
+2025-12-16 14:35:38,565 - INFO - REQUEST cancelMktData {'reqId': 16}
+2025-12-16 14:35:38,565 - INFO - SENDING cancelMktData b'\x00\x00\x00\x072\x002\x0016\x00'
+2025-12-16 14:35:38,566 - INFO - ANSWER tickSize {'reqId': 16, 'tickType': 69, 'size': 3}
+2025-12-16 14:35:38,566 - INFO - ANSWER tickSize {'reqId': 16, 'tickType': 70, 'size': 1}
+2025-12-16 14:35:38,567 - INFO - ANSWER tickSize {'reqId': 16, 'tickType': 74, 'size': 13}
+2025-12-16 14:35:38,567 - INFO - ANSWER tickSize {'reqId': 16, 'tickType': 71, 'size': 1}
+2025-12-16 14:35:38,568 - INFO - ANSWER tickString {'reqId': 16, 'tickType': 88, 'value': '1765879877'}
+2025-12-16 14:35:39,067 - INFO - REQUEST reqMarketDataType {'marketDataType': 3}
+2025-12-16 14:35:39,067 - INFO - SENDING reqMarketDataType b'\x00\x00\x00\x0759\x001\x003\x00'
+2025-12-16 14:35:39,068 - INFO - REQUEST reqMktData {'reqId': 17, 'contract': 2516661782480: 0,MU,STK,,0.0,,,SMART,,USD,,,False,,combo:, 'genericTickList': '106', 'snapshot': False, 'regulatorySnapshot': False, 'mktDataOptions': []}
+2025-12-16 14:35:39,068 - INFO - SENDING reqMktData b'\x00\x00\x0001\x0011\x0017\x000\x00MU\x00STK\x00\x000.0\x00\x00\x00SMART\x00\x00USD\x00\x00\x000\x00106\x000\x000\x00\x00'
+2025-12-16 14:35:39,618 - INFO - ANSWER marketDataType {'reqId': 17, 'marketDataType': 3}
+2025-12-16 14:35:40,081 - INFO - ANSWER tickReqParams {'tickerId': 17, 'minTick': 0.01, 'bboExchange': '9c0001', 'snapshotPermissions': 4}
+2025-12-16 14:35:40,082 - INFO - REQUEST cancelMktData {'reqId': 17}
+2025-12-16 14:35:40,082 - INFO - ANSWER tickSize {'reqId': 17, 'tickType': 69, 'size': 1}
+2025-12-16 14:35:40,082 - INFO - SENDING cancelMktData b'\x00\x00\x00\x072\x002\x0017\x00'
+2025-12-16 14:35:40,082 - INFO - ANSWER tickSize {'reqId': 17, 'tickType': 70, 'size': 1}
+2025-12-16 14:35:40,082 - INFO - ANSWER tickSize {'reqId': 17, 'tickType': 71, 'size': 1}
+2025-12-16 14:35:40,082 - INFO - ANSWER tickString {'reqId': 17, 'tickType': 88, 'value': '1765880328'}
+2025-12-16 14:35:40,082 - INFO - ANSWER tickSize {'reqId': 17, 'tickType': 74, 'size': 288}
+2025-12-16 14:35:40,583 - INFO - REQUEST reqMarketDataType {'marketDataType': 3}
+2025-12-16 14:35:40,583 - INFO - SENDING reqMarketDataType b'\x00\x00\x00\x0759\x001\x003\x00'
+2025-12-16 14:35:40,584 - INFO - REQUEST reqMktData {'reqId': 18, 'contract': 2516661782720: 0,TMUS,STK,,0.0,,,SMART,,USD,,,False,,combo:, 'genericTickList': '106', 'snapshot': False, 'regulatorySnapshot': False, 'mktDataOptions': []}
+2025-12-16 14:35:40,584 - INFO - SENDING reqMktData b'\x00\x00\x0021\x0011\x0018\x000\x00TMUS\x00STK\x00\x000.0\x00\x00\x00SMART\x00\x00USD\x00\x00\x000\x00106\x000\x000\x00\x00'
+2025-12-16 14:35:41,120 - INFO - ANSWER marketDataType {'reqId': 18, 'marketDataType': 3}
+2025-12-16 14:35:41,582 - INFO - ANSWER tickReqParams {'tickerId': 18, 'minTick': 0.01, 'bboExchange': '9c0001', 'snapshotPermissions': 4}
+2025-12-16 14:35:41,583 - INFO - REQUEST cancelMktData {'reqId': 18}
+2025-12-16 14:35:41,583 - INFO - ANSWER tickSize {'reqId': 18, 'tickType': 69, 'size': 1}
+2025-12-16 14:35:41,583 - INFO - SENDING cancelMktData b'\x00\x00\x00\x072\x002\x0018\x00'
+2025-12-16 14:35:41,584 - INFO - ANSWER tickSize {'reqId': 18, 'tickType': 70, 'size': 1}
+2025-12-16 14:35:41,584 - INFO - ANSWER tickSize {'reqId': 18, 'tickType': 74, 'size': 0}
+2025-12-16 14:35:42,085 - INFO - REQUEST reqMarketDataType {'marketDataType': 3}
+2025-12-16 14:35:42,085 - INFO - SENDING reqMarketDataType b'\x00\x00\x00\x0759\x001\x003\x00'
+2025-12-16 14:35:42,086 - INFO - REQUEST reqMktData {'reqId': 19, 'contract': 2516661781280: 0,AMAT,STK,,0.0,,,SMART,,USD,,,False,,combo:, 'genericTickList': '106', 'snapshot': False, 'regulatorySnapshot': False, 'mktDataOptions': []}
+2025-12-16 14:35:42,086 - INFO - SENDING reqMktData b'\x00\x00\x0021\x0011\x0019\x000\x00AMAT\x00STK\x00\x000.0\x00\x00\x00SMART\x00\x00USD\x00\x00\x000\x00106\x000\x000\x00\x00'
+2025-12-16 14:35:42,720 - INFO - ANSWER marketDataType {'reqId': 19, 'marketDataType': 3}
+2025-12-16 14:35:43,219 - INFO - ANSWER tickReqParams {'tickerId': 19, 'minTick': 0.01, 'bboExchange': '9c0001', 'snapshotPermissions': 4}
+2025-12-16 14:35:43,221 - INFO - REQUEST cancelMktData {'reqId': 19}
+2025-12-16 14:35:43,221 - INFO - ANSWER tickSize {'reqId': 19, 'tickType': 69, 'size': 1}
+2025-12-16 14:35:43,221 - INFO - SENDING cancelMktData b'\x00\x00\x00\x072\x002\x0019\x00'
+2025-12-16 14:35:43,222 - INFO - ANSWER tickSize {'reqId': 19, 'tickType': 70, 'size': 2}
+2025-12-16 14:35:43,223 - INFO - ANSWER tickSize {'reqId': 19, 'tickType': 74, 'size': 6}
+2025-12-16 14:35:43,723 - INFO - REQUEST reqMarketDataType {'marketDataType': 3}
+2025-12-16 14:35:43,724 - INFO - SENDING reqMarketDataType b'\x00\x00\x00\x0759\x001\x003\x00'
+2025-12-16 14:35:43,724 - INFO - REQUEST reqMktData {'reqId': 20, 'contract': 2516661782000: 0,PEP,STK,,0.0,,,SMART,,USD,,,False,,combo:, 'genericTickList': '106', 'snapshot': False, 'regulatorySnapshot': False, 'mktDataOptions': []}
+2025-12-16 14:35:43,725 - INFO - SENDING reqMktData b'\x00\x00\x0011\x0011\x0020\x000\x00PEP\x00STK\x00\x000.0\x00\x00\x00SMART\x00\x00USD\x00\x00\x000\x00106\x000\x000\x00\x00'
+2025-12-16 14:35:44,321 - INFO - ANSWER marketDataType {'reqId': 20, 'marketDataType': 3}
+2025-12-16 14:35:44,817 - INFO - ANSWER tickReqParams {'tickerId': 20, 'minTick': 0.01, 'bboExchange': '9c0001', 'snapshotPermissions': 4}
+2025-12-16 14:35:44,818 - INFO - REQUEST cancelMktData {'reqId': 20}
+2025-12-16 14:35:44,818 - INFO - ANSWER tickSize {'reqId': 20, 'tickType': 69, 'size': 1}
+2025-12-16 14:35:44,818 - INFO - SENDING cancelMktData b'\x00\x00\x00\x072\x002\x0020\x00'
+2025-12-16 14:35:44,818 - INFO - ANSWER tickSize {'reqId': 20, 'tickType': 70, 'size': 4}
+2025-12-16 14:35:44,818 - INFO - ANSWER tickSize {'reqId': 20, 'tickType': 74, 'size': 4}
+2025-12-16 14:35:45,319 - INFO - REQUEST reqMarketDataType {'marketDataType': 3}
+2025-12-16 14:35:45,319 - INFO - SENDING reqMarketDataType b'\x00\x00\x00\x0759\x001\x003\x00'
+2025-12-16 14:35:45,320 - INFO - REQUEST reqMktData {'reqId': 21, 'contract': 2516661782480: 0,LRCX,STK,,0.0,,,SMART,,USD,,,False,,combo:, 'genericTickList': '106', 'snapshot': False, 'regulatorySnapshot': False, 'mktDataOptions': []}
+2025-12-16 14:35:45,320 - INFO - SENDING reqMktData b'\x00\x00\x0021\x0011\x0021\x000\x00LRCX\x00STK\x00\x000.0\x00\x00\x00SMART\x00\x00USD\x00\x00\x000\x00106\x000\x000\x00\x00'
+2025-12-16 14:35:45,863 - INFO - ANSWER marketDataType {'reqId': 21, 'marketDataType': 3}
+2025-12-16 14:35:46,380 - INFO - ANSWER tickReqParams {'tickerId': 21, 'minTick': 0.01, 'bboExchange': '9c0001', 'snapshotPermissions': 4}
+2025-12-16 14:35:46,381 - INFO - REQUEST cancelMktData {'reqId': 21}
+2025-12-16 14:35:46,381 - INFO - SENDING cancelMktData b'\x00\x00\x00\x072\x002\x0021\x00'
+2025-12-16 14:35:46,382 - INFO - ANSWER tickSize {'reqId': 21, 'tickType': 69, 'size': 1}
+2025-12-16 14:35:46,382 - INFO - ANSWER tickSize {'reqId': 21, 'tickType': 70, 'size': 2}
+2025-12-16 14:35:46,382 - INFO - ANSWER tickSize {'reqId': 21, 'tickType': 74, 'size': 65}
+2025-12-16 14:35:46,382 - INFO - ANSWER tickSize {'reqId': 21, 'tickType': 71, 'size': 1}
+2025-12-16 14:35:46,382 - INFO - ANSWER tickString {'reqId': 21, 'tickType': 88, 'value': '1765879346'}
+2025-12-16 14:35:46,883 - INFO - REQUEST reqMarketDataType {'marketDataType': 3}
+2025-12-16 14:35:46,883 - INFO - SENDING reqMarketDataType b'\x00\x00\x00\x0759\x001\x003\x00'
+2025-12-16 14:35:46,883 - INFO - REQUEST reqMktData {'reqId': 22, 'contract': 2516661782720: 0,ISRG,STK,,0.0,,,SMART,,USD,,,False,,combo:, 'genericTickList': '106', 'snapshot': False, 'regulatorySnapshot': False, 'mktDataOptions': []}
+2025-12-16 14:35:46,883 - INFO - SENDING reqMktData b'\x00\x00\x0021\x0011\x0022\x000\x00ISRG\x00STK\x00\x000.0\x00\x00\x00SMART\x00\x00USD\x00\x00\x000\x00106\x000\x000\x00\x00'
+2025-12-16 14:35:47,558 - INFO - ANSWER marketDataType {'reqId': 22, 'marketDataType': 3}
+2025-12-16 14:35:48,074 - INFO - ANSWER tickReqParams {'tickerId': 22, 'minTick': 0.01, 'bboExchange': '9c0001', 'snapshotPermissions': 4}
+2025-12-16 14:35:48,075 - INFO - REQUEST cancelMktData {'reqId': 22}
+2025-12-16 14:35:48,075 - INFO - SENDING cancelMktData b'\x00\x00\x00\x072\x002\x0022\x00'
+2025-12-16 14:35:48,076 - INFO - ANSWER tickSize {'reqId': 22, 'tickType': 69, 'size': 4}
+2025-12-16 14:35:48,076 - INFO - ANSWER tickSize {'reqId': 22, 'tickType': 70, 'size': 1}
+2025-12-16 14:35:48,076 - INFO - ANSWER tickSize {'reqId': 22, 'tickType': 74, 'size': 3}
+2025-12-16 14:35:48,576 - INFO - REQUEST reqMarketDataType {'marketDataType': 3}
+2025-12-16 14:35:48,576 - INFO - SENDING reqMarketDataType b'\x00\x00\x00\x0759\x001\x003\x00'
+2025-12-16 14:35:48,577 - INFO - REQUEST reqMktData {'reqId': 23, 'contract': 2516661782720: 0,QCOM,STK,,0.0,,,SMART,,USD,,,False,,combo:, 'genericTickList': '106', 'snapshot': False, 'regulatorySnapshot': False, 'mktDataOptions': []}
+2025-12-16 14:35:48,577 - INFO - SENDING reqMktData b'\x00\x00\x0021\x0011\x0023\x000\x00QCOM\x00STK\x00\x000.0\x00\x00\x00SMART\x00\x00USD\x00\x00\x000\x00106\x000\x000\x00\x00'
+2025-12-16 14:35:49,124 - INFO - ANSWER marketDataType {'reqId': 23, 'marketDataType': 3}
+2025-12-16 14:35:49,379 - INFO - ANSWER tickReqParams {'tickerId': 23, 'minTick': 0.0, 'bboExchange': '9c0001', 'snapshotPermissions': 4}
+2025-12-16 14:35:49,380 - INFO - REQUEST cancelMktData {'reqId': 23}
+2025-12-16 14:35:49,380 - INFO - SENDING cancelMktData b'\x00\x00\x00\x072\x002\x0023\x00'
+2025-12-16 14:35:49,880 - INFO - REQUEST reqMarketDataType {'marketDataType': 3}
+2025-12-16 14:35:49,880 - INFO - SENDING reqMarketDataType b'\x00\x00\x00\x0759\x001\x003\x00'
+2025-12-16 14:35:49,881 - INFO - REQUEST reqMktData {'reqId': 24, 'contract': 2516661782720: 0,INTU,STK,,0.0,,,SMART,,USD,,,False,,combo:, 'genericTickList': '106', 'snapshot': False, 'regulatorySnapshot': False, 'mktDataOptions': []}
+2025-12-16 14:35:49,881 - INFO - SENDING reqMktData b'\x00\x00\x0021\x0011\x0024\x000\x00INTU\x00STK\x00\x000.0\x00\x00\x00SMART\x00\x00USD\x00\x00\x000\x00106\x000\x000\x00\x00'
+2025-12-16 14:35:50,583 - INFO - ANSWER marketDataType {'reqId': 24, 'marketDataType': 3}
+2025-12-16 14:35:51,045 - INFO - ANSWER tickReqParams {'tickerId': 24, 'minTick': 0.01, 'bboExchange': '9c0001', 'snapshotPermissions': 4}
+2025-12-16 14:35:51,045 - INFO - REQUEST cancelMktData {'reqId': 24}
+2025-12-16 14:35:51,046 - INFO - SENDING cancelMktData b'\x00\x00\x00\x072\x002\x0024\x00'
+2025-12-16 14:35:51,046 - INFO - ANSWER tickSize {'reqId': 24, 'tickType': 69, 'size': 7}
+2025-12-16 14:35:51,046 - INFO - ANSWER tickSize {'reqId': 24, 'tickType': 70, 'size': 1}
+2025-12-16 14:35:51,046 - INFO - ANSWER tickSize {'reqId': 24, 'tickType': 74, 'size': 0}
+2025-12-16 14:35:51,547 - INFO - REQUEST reqMarketDataType {'marketDataType': 3}
+2025-12-16 14:35:51,547 - INFO - SENDING reqMarketDataType b'\x00\x00\x00\x0759\x001\x003\x00'
+2025-12-16 14:35:51,548 - INFO - REQUEST reqMktData {'reqId': 25, 'contract': 2516661782240: 0,INTC,STK,,0.0,,,SMART,,USD,,,False,,combo:, 'genericTickList': '106', 'snapshot': False, 'regulatorySnapshot': False, 'mktDataOptions': []}
+2025-12-16 14:35:51,549 - INFO - SENDING reqMktData b'\x00\x00\x0021\x0011\x0025\x000\x00INTC\x00STK\x00\x000.0\x00\x00\x00SMART\x00\x00USD\x00\x00\x000\x00106\x000\x000\x00\x00'
+2025-12-16 14:35:52,086 - INFO - ANSWER marketDataType {'reqId': 25, 'marketDataType': 3}
+2025-12-16 14:35:52,593 - INFO - ANSWER tickReqParams {'tickerId': 25, 'minTick': 0.01, 'bboExchange': '9c0001', 'snapshotPermissions': 4}
+2025-12-16 14:35:52,594 - INFO - REQUEST cancelMktData {'reqId': 25}
+2025-12-16 14:35:52,594 - INFO - SENDING cancelMktData b'\x00\x00\x00\x072\x002\x0025\x00'
+2025-12-16 14:35:52,594 - INFO - ANSWER tickSize {'reqId': 25, 'tickType': 74, 'size': 1132}
+2025-12-16 14:35:52,594 - INFO - ANSWER tickSize {'reqId': 25, 'tickType': 71, 'size': 1}
+2025-12-16 14:35:52,595 - INFO - ANSWER tickString {'reqId': 25, 'tickType': 88, 'value': '1765880381'}
+2025-12-16 14:35:52,595 - INFO - ANSWER tickSize {'reqId': 25, 'tickType': 69, 'size': 35}
+2025-12-16 14:35:52,595 - INFO - ANSWER tickSize {'reqId': 25, 'tickType': 70, 'size': 2}
+2025-12-16 14:35:53,095 - INFO - REQUEST reqMarketDataType {'marketDataType': 3}
+2025-12-16 14:35:53,095 - INFO - SENDING reqMarketDataType b'\x00\x00\x00\x0759\x001\x003\x00'
+2025-12-16 14:35:53,096 - INFO - REQUEST reqMktData {'reqId': 26, 'contract': 2516661782240: 0,BKNG,STK,,0.0,,,SMART,,USD,,,False,,combo:, 'genericTickList': '106', 'snapshot': False, 'regulatorySnapshot': False, 'mktDataOptions': []}
+2025-12-16 14:35:53,096 - INFO - SENDING reqMktData b'\x00\x00\x0021\x0011\x0026\x000\x00BKNG\x00STK\x00\x000.0\x00\x00\x00SMART\x00\x00USD\x00\x00\x000\x00106\x000\x000\x00\x00'
+2025-12-16 14:35:53,685 - INFO - ANSWER marketDataType {'reqId': 26, 'marketDataType': 3}
+2025-12-16 14:35:54,196 - INFO - ANSWER tickReqParams {'tickerId': 26, 'minTick': 0.01, 'bboExchange': '9c0001', 'snapshotPermissions': 4}
+2025-12-16 14:35:54,197 - INFO - REQUEST cancelMktData {'reqId': 26}
+2025-12-16 14:35:54,197 - INFO - SENDING cancelMktData b'\x00\x00\x00\x072\x002\x0026\x00'
+2025-12-16 14:35:54,197 - INFO - ANSWER tickSize {'reqId': 26, 'tickType': 69, 'size': 1}
+2025-12-16 14:35:54,197 - INFO - ANSWER tickSize {'reqId': 26, 'tickType': 70, 'size': 2}
+2025-12-16 14:35:54,197 - INFO - ANSWER tickSize {'reqId': 26, 'tickType': 74, 'size': 0}
+2025-12-16 14:35:54,697 - INFO - REQUEST reqMarketDataType {'marketDataType': 3}
+2025-12-16 14:35:54,698 - INFO - SENDING reqMarketDataType b'\x00\x00\x00\x0759\x001\x003\x00'
+2025-12-16 14:35:54,698 - INFO - REQUEST reqMktData {'reqId': 27, 'contract': 2516661782240: 0,AMGN,STK,,0.0,,,SMART,,USD,,,False,,combo:, 'genericTickList': '106', 'snapshot': False, 'regulatorySnapshot': False, 'mktDataOptions': []}
+2025-12-16 14:35:54,698 - INFO - SENDING reqMktData b'\x00\x00\x0021\x0011\x0027\x000\x00AMGN\x00STK\x00\x000.0\x00\x00\x00SMART\x00\x00USD\x00\x00\x000\x00106\x000\x000\x00\x00'
+2025-12-16 14:35:55,289 - INFO - ANSWER marketDataType {'reqId': 27, 'marketDataType': 3}
+2025-12-16 14:35:55,747 - INFO - ANSWER tickReqParams {'tickerId': 27, 'minTick': 0.01, 'bboExchange': '9c0001', 'snapshotPermissions': 4}
+2025-12-16 14:35:55,747 - INFO - REQUEST cancelMktData {'reqId': 27}
+2025-12-16 14:35:55,747 - INFO - SENDING cancelMktData b'\x00\x00\x00\x072\x002\x0027\x00'
+2025-12-16 14:35:55,747 - INFO - ANSWER tickSize {'reqId': 27, 'tickType': 71, 'size': 1}
+2025-12-16 14:35:55,747 - INFO - ANSWER tickString {'reqId': 27, 'tickType': 88, 'value': '1765879071'}
+2025-12-16 14:35:55,747 - INFO - ANSWER tickSize {'reqId': 27, 'tickType': 74, 'size': 4}
+2025-12-16 14:35:55,747 - INFO - ANSWER tickSize {'reqId': 27, 'tickType': 69, 'size': 1}
+2025-12-16 14:35:55,747 - INFO - ANSWER tickSize {'reqId': 27, 'tickType': 70, 'size': 2}
+2025-12-16 14:35:56,247 - INFO - REQUEST reqMarketDataType {'marketDataType': 3}
+2025-12-16 14:35:56,248 - INFO - SENDING reqMarketDataType b'\x00\x00\x00\x0759\x001\x003\x00'
+2025-12-16 14:35:56,248 - INFO - REQUEST reqMktData {'reqId': 28, 'contract': 2516661782240: 0,TXN,STK,,0.0,,,SMART,,USD,,,False,,combo:, 'genericTickList': '106', 'snapshot': False, 'regulatorySnapshot': False, 'mktDataOptions': []}
+2025-12-16 14:35:56,248 - INFO - SENDING reqMktData b'\x00\x00\x0011\x0011\x0028\x000\x00TXN\x00STK\x00\x000.0\x00\x00\x00SMART\x00\x00USD\x00\x00\x000\x00106\x000\x000\x00\x00'
+2025-12-16 14:35:56,791 - INFO - ANSWER marketDataType {'reqId': 28, 'marketDataType': 3}
+2025-12-16 14:35:57,302 - INFO - ANSWER tickReqParams {'tickerId': 28, 'minTick': 0.01, 'bboExchange': '9c0001', 'snapshotPermissions': 4}
+2025-12-16 14:35:57,304 - INFO - REQUEST cancelMktData {'reqId': 28}
+2025-12-16 14:35:57,304 - INFO - SENDING cancelMktData b'\x00\x00\x00\x072\x002\x0028\x00'
+2025-12-16 14:35:57,305 - INFO - ANSWER tickSize {'reqId': 28, 'tickType': 69, 'size': 10}
+2025-12-16 14:35:57,305 - INFO - ANSWER tickSize {'reqId': 28, 'tickType': 70, 'size': 1}
+2025-12-16 14:35:57,306 - INFO - ANSWER tickSize {'reqId': 28, 'tickType': 71, 'size': 1}
+2025-12-16 14:35:57,306 - INFO - ANSWER tickString {'reqId': 28, 'tickType': 88, 'value': '1765877757'}
+2025-12-16 14:35:57,306 - INFO - ANSWER tickSize {'reqId': 28, 'tickType': 74, 'size': 15}
+2025-12-16 14:35:57,805 - INFO - REQUEST reqMarketDataType {'marketDataType': 3}
+2025-12-16 14:35:57,805 - INFO - SENDING reqMarketDataType b'\x00\x00\x00\x0759\x001\x003\x00'
+2025-12-16 14:35:57,805 - INFO - REQUEST reqMktData {'reqId': 29, 'contract': 2516661782240: 0,KLAC,STK,,0.0,,,SMART,,USD,,,False,,combo:, 'genericTickList': '106', 'snapshot': False, 'regulatorySnapshot': False, 'mktDataOptions': []}
+2025-12-16 14:35:57,806 - INFO - SENDING reqMktData b'\x00\x00\x0021\x0011\x0029\x000\x00KLAC\x00STK\x00\x000.0\x00\x00\x00SMART\x00\x00USD\x00\x00\x000\x00106\x000\x000\x00\x00'
+2025-12-16 14:35:58,696 - INFO - ANSWER marketDataType {'reqId': 29, 'marketDataType': 3}
+2025-12-16 14:35:58,698 - INFO - ANSWER tickReqParams {'tickerId': 29, 'minTick': 0.0, 'bboExchange': '9c0001', 'snapshotPermissions': 4}
+2025-12-16 14:35:58,699 - INFO - REQUEST cancelMktData {'reqId': 29}
+2025-12-16 14:35:58,699 - INFO - SENDING cancelMktData b'\x00\x00\x00\x072\x002\x0029\x00'
+2025-12-16 14:35:59,200 - INFO - REQUEST reqMarketDataType {'marketDataType': 3}
+2025-12-16 14:35:59,201 - INFO - SENDING reqMarketDataType b'\x00\x00\x00\x0759\x001\x003\x00'
+2025-12-16 14:35:59,201 - INFO - REQUEST reqMktData {'reqId': 30, 'contract': 2516661782240: 0,PDD,STK,,0.0,,,SMART,,USD,,,False,,combo:, 'genericTickList': '106', 'snapshot': False, 'regulatorySnapshot': False, 'mktDataOptions': []}
+2025-12-16 14:35:59,202 - INFO - SENDING reqMktData b'\x00\x00\x0011\x0011\x0030\x000\x00PDD\x00STK\x00\x000.0\x00\x00\x00SMART\x00\x00USD\x00\x00\x000\x00106\x000\x000\x00\x00'
+2025-12-16 14:35:59,940 - INFO - ANSWER marketDataType {'reqId': 30, 'marketDataType': 3}
+2025-12-16 14:36:00,439 - INFO - ANSWER tickReqParams {'tickerId': 30, 'minTick': 0.01, 'bboExchange': '9c0001', 'snapshotPermissions': 4}
+2025-12-16 14:36:00,439 - INFO - REQUEST cancelMktData {'reqId': 30}
+2025-12-16 14:36:00,439 - INFO - ANSWER tickSize {'reqId': 30, 'tickType': 69, 'size': 1}
+2025-12-16 14:36:00,440 - INFO - SENDING cancelMktData b'\x00\x00\x00\x072\x002\x0030\x00'
+2025-12-16 14:36:00,440 - INFO - ANSWER tickSize {'reqId': 30, 'tickType': 70, 'size': 1}
+2025-12-16 14:36:00,440 - INFO - ANSWER tickSize {'reqId': 30, 'tickType': 74, 'size': 312}
+2025-12-16 14:36:00,440 - INFO - ANSWER tickSize {'reqId': 30, 'tickType': 71, 'size': 1}
+2025-12-16 14:36:00,440 - INFO - ANSWER tickString {'reqId': 30, 'tickType': 88, 'value': '1765880319'}
+2025-12-16 14:36:00,942 - INFO - REQUEST reqMarketDataType {'marketDataType': 3}
+2025-12-16 14:36:00,942 - INFO - SENDING reqMarketDataType b'\x00\x00\x00\x0759\x001\x003\x00'
+2025-12-16 14:36:00,943 - INFO - REQUEST reqMktData {'reqId': 31, 'contract': 2516661782720: 0,GILD,STK,,0.0,,,SMART,,USD,,,False,,combo:, 'genericTickList': '106', 'snapshot': False, 'regulatorySnapshot': False, 'mktDataOptions': []}
+2025-12-16 14:36:00,944 - INFO - SENDING reqMktData b'\x00\x00\x0021\x0011\x0031\x000\x00GILD\x00STK\x00\x000.0\x00\x00\x00SMART\x00\x00USD\x00\x00\x000\x00106\x000\x000\x00\x00'
+2025-12-16 14:36:01,475 - INFO - ANSWER marketDataType {'reqId': 31, 'marketDataType': 3}
+2025-12-16 14:36:01,933 - INFO - ANSWER tickReqParams {'tickerId': 31, 'minTick': 0.01, 'bboExchange': '9c0001', 'snapshotPermissions': 4}
+2025-12-16 14:36:02,182 - INFO - REQUEST cancelMktData {'reqId': 31}
+2025-12-16 14:36:02,182 - INFO - ANSWER tickSize {'reqId': 31, 'tickType': 69, 'size': 1}
+2025-12-16 14:36:02,182 - INFO - SENDING cancelMktData b'\x00\x00\x00\x072\x002\x0031\x00'
+2025-12-16 14:36:02,182 - INFO - ANSWER tickSize {'reqId': 31, 'tickType': 70, 'size': 1}
+2025-12-16 14:36:02,182 - INFO - ANSWER tickSize {'reqId': 31, 'tickType': 74, 'size': 0}
+2025-12-16 14:36:02,683 - INFO - REQUEST reqMarketDataType {'marketDataType': 3}
+2025-12-16 14:36:02,683 - INFO - SENDING reqMarketDataType b'\x00\x00\x00\x0759\x001\x003\x00'
+2025-12-16 14:36:02,684 - INFO - REQUEST reqMktData {'reqId': 32, 'contract': 2516661782480: 0,ADBE,STK,,0.0,,,SMART,,USD,,,False,,combo:, 'genericTickList': '106', 'snapshot': False, 'regulatorySnapshot': False, 'mktDataOptions': []}
+2025-12-16 14:36:02,684 - INFO - SENDING reqMktData b'\x00\x00\x0021\x0011\x0032\x000\x00ADBE\x00STK\x00\x000.0\x00\x00\x00SMART\x00\x00USD\x00\x00\x000\x00106\x000\x000\x00\x00'
+2025-12-16 14:36:03,416 - INFO - ANSWER marketDataType {'reqId': 32, 'marketDataType': 3}
+2025-12-16 14:36:03,876 - INFO - ANSWER tickReqParams {'tickerId': 32, 'minTick': 0.01, 'bboExchange': '9c0001', 'snapshotPermissions': 4}
+2025-12-16 14:36:03,877 - INFO - REQUEST cancelMktData {'reqId': 32}
+2025-12-16 14:36:03,877 - INFO - ANSWER tickSize {'reqId': 32, 'tickType': 69, 'size': 1}
+2025-12-16 14:36:03,877 - INFO - SENDING cancelMktData b'\x00\x00\x00\x072\x002\x0032\x00'
+2025-12-16 14:36:03,877 - INFO - ANSWER tickSize {'reqId': 32, 'tickType': 70, 'size': 1}
+2025-12-16 14:36:03,877 - INFO - ANSWER tickSize {'reqId': 32, 'tickType': 71, 'size': 1}
+2025-12-16 14:36:03,877 - INFO - ANSWER tickString {'reqId': 32, 'tickType': 88, 'value': '1765879910'}
+2025-12-16 14:36:03,878 - INFO - ANSWER tickSize {'reqId': 32, 'tickType': 74, 'size': 27}
+2025-12-16 14:36:04,378 - INFO - REQUEST reqMarketDataType {'marketDataType': 3}
+2025-12-16 14:36:04,378 - INFO - SENDING reqMarketDataType b'\x00\x00\x00\x0759\x001\x003\x00'
+2025-12-16 14:36:04,379 - INFO - REQUEST reqMktData {'reqId': 33, 'contract': 2516661781280: 0,ADI,STK,,0.0,,,SMART,,USD,,,False,,combo:, 'genericTickList': '106', 'snapshot': False, 'regulatorySnapshot': False, 'mktDataOptions': []}
+2025-12-16 14:36:04,379 - INFO - SENDING reqMktData b'\x00\x00\x0011\x0011\x0033\x000\x00ADI\x00STK\x00\x000.0\x00\x00\x00SMART\x00\x00USD\x00\x00\x000\x00106\x000\x000\x00\x00'
+2025-12-16 14:36:04,919 - INFO - ANSWER marketDataType {'reqId': 33, 'marketDataType': 3}
+2025-12-16 14:36:05,360 - INFO - ANSWER tickReqParams {'tickerId': 33, 'minTick': 0.01, 'bboExchange': '9c0001', 'snapshotPermissions': 4}
+2025-12-16 14:36:05,615 - INFO - REQUEST cancelMktData {'reqId': 33}
+2025-12-16 14:36:05,616 - INFO - ANSWER tickSize {'reqId': 33, 'tickType': 69, 'size': 1}
+2025-12-16 14:36:05,616 - INFO - SENDING cancelMktData b'\x00\x00\x00\x072\x002\x0033\x00'
+2025-12-16 14:36:05,617 - INFO - ANSWER tickSize {'reqId': 33, 'tickType': 70, 'size': 10}
+2025-12-16 14:36:05,617 - INFO - ANSWER tickSize {'reqId': 33, 'tickType': 74, 'size': 3}
+2025-12-16 14:36:06,118 - INFO - REQUEST reqMarketDataType {'marketDataType': 3}
+2025-12-16 14:36:06,119 - INFO - SENDING reqMarketDataType b'\x00\x00\x00\x0759\x001\x003\x00'
+2025-12-16 14:36:06,119 - INFO - REQUEST reqMktData {'reqId': 34, 'contract': 2516661782240: 0,ARM,STK,,0.0,,,SMART,,USD,,,False,,combo:, 'genericTickList': '106', 'snapshot': False, 'regulatorySnapshot': False, 'mktDataOptions': []}
+2025-12-16 14:36:06,119 - INFO - SENDING reqMktData b'\x00\x00\x0011\x0011\x0034\x000\x00ARM\x00STK\x00\x000.0\x00\x00\x00SMART\x00\x00USD\x00\x00\x000\x00106\x000\x000\x00\x00'
+2025-12-16 14:36:06,820 - INFO - ANSWER marketDataType {'reqId': 34, 'marketDataType': 3}
+2025-12-16 14:36:07,292 - INFO - ANSWER tickReqParams {'tickerId': 34, 'minTick': 0.01, 'bboExchange': '9c0001', 'snapshotPermissions': 4}
+2025-12-16 14:36:07,293 - INFO - REQUEST cancelMktData {'reqId': 34}
+2025-12-16 14:36:07,294 - INFO - SENDING cancelMktData b'\x00\x00\x00\x072\x002\x0034\x00'
+2025-12-16 14:36:07,294 - INFO - ANSWER tickSize {'reqId': 34, 'tickType': 69, 'size': 1}
+2025-12-16 14:36:07,295 - INFO - ANSWER tickSize {'reqId': 34, 'tickType': 70, 'size': 1}
+2025-12-16 14:36:07,295 - INFO - ANSWER tickSize {'reqId': 34, 'tickType': 71, 'size': 1}
+2025-12-16 14:36:07,295 - INFO - ANSWER tickString {'reqId': 34, 'tickType': 88, 'value': '1765877881'}
+2025-12-16 14:36:07,296 - INFO - ANSWER tickSize {'reqId': 34, 'tickType': 74, 'size': 23}
+2025-12-16 14:36:07,795 - INFO - REQUEST reqMarketDataType {'marketDataType': 3}
+2025-12-16 14:36:07,796 - INFO - SENDING reqMarketDataType b'\x00\x00\x00\x0759\x001\x003\x00'
+2025-12-16 14:36:07,796 - INFO - REQUEST reqMktData {'reqId': 35, 'contract': 2516661782720: 0,PANW,STK,,0.0,,,SMART,,USD,,,False,,combo:, 'genericTickList': '106', 'snapshot': False, 'regulatorySnapshot': False, 'mktDataOptions': []}
+2025-12-16 14:36:07,796 - INFO - SENDING reqMktData b'\x00\x00\x0021\x0011\x0035\x000\x00PANW\x00STK\x00\x000.0\x00\x00\x00SMART\x00\x00USD\x00\x00\x000\x00106\x000\x000\x00\x00'
+2025-12-16 14:36:08,322 - INFO - ANSWER marketDataType {'reqId': 35, 'marketDataType': 3}
+2025-12-16 14:36:08,776 - INFO - ANSWER tickReqParams {'tickerId': 35, 'minTick': 0.01, 'bboExchange': '9c0001', 'snapshotPermissions': 4}
+2025-12-16 14:36:09,026 - INFO - REQUEST cancelMktData {'reqId': 35}
+2025-12-16 14:36:09,026 - INFO - ANSWER tickSize {'reqId': 35, 'tickType': 69, 'size': 2}
+2025-12-16 14:36:09,026 - INFO - SENDING cancelMktData b'\x00\x00\x00\x072\x002\x0035\x00'
+2025-12-16 14:36:09,027 - INFO - ANSWER tickSize {'reqId': 35, 'tickType': 70, 'size': 1}
+2025-12-16 14:36:09,027 - INFO - ANSWER tickSize {'reqId': 35, 'tickType': 71, 'size': 1}
+2025-12-16 14:36:09,027 - INFO - ANSWER tickString {'reqId': 35, 'tickType': 88, 'value': '1765879553'}
+2025-12-16 14:36:09,027 - INFO - ANSWER tickSize {'reqId': 35, 'tickType': 74, 'size': 88}
+2025-12-16 14:36:09,528 - INFO - REQUEST reqMarketDataType {'marketDataType': 3}
+2025-12-16 14:36:09,528 - INFO - SENDING reqMarketDataType b'\x00\x00\x00\x0759\x001\x003\x00'
+2025-12-16 14:36:09,528 - INFO - REQUEST reqMktData {'reqId': 36, 'contract': 2516661782480: 0,HON,STK,,0.0,,,SMART,,USD,,,False,,combo:, 'genericTickList': '106', 'snapshot': False, 'regulatorySnapshot': False, 'mktDataOptions': []}
+2025-12-16 14:36:09,528 - INFO - SENDING reqMktData b'\x00\x00\x0011\x0011\x0036\x000\x00HON\x00STK\x00\x000.0\x00\x00\x00SMART\x00\x00USD\x00\x00\x000\x00106\x000\x000\x00\x00'
+2025-12-16 14:36:09,988 - INFO - ANSWER marketDataType {'reqId': 36, 'marketDataType': 3}
+2025-12-16 14:36:10,447 - INFO - ANSWER tickReqParams {'tickerId': 36, 'minTick': 0.01, 'bboExchange': '9c0001', 'snapshotPermissions': 4}
+2025-12-16 14:36:10,448 - INFO - REQUEST cancelMktData {'reqId': 36}
+2025-12-16 14:36:10,448 - INFO - ANSWER tickSize {'reqId': 36, 'tickType': 69, 'size': 1}
+2025-12-16 14:36:10,448 - INFO - SENDING cancelMktData b'\x00\x00\x00\x072\x002\x0036\x00'
+2025-12-16 14:36:10,449 - INFO - ANSWER tickSize {'reqId': 36, 'tickType': 70, 'size': 1}
+2025-12-16 14:36:10,449 - INFO - ANSWER tickSize {'reqId': 36, 'tickType': 74, 'size': 1}
+2025-12-16 14:36:10,950 - INFO - REQUEST reqMarketDataType {'marketDataType': 3}
+2025-12-16 14:36:10,950 - INFO - SENDING reqMarketDataType b'\x00\x00\x00\x0759\x001\x003\x00'
+2025-12-16 14:36:10,951 - INFO - REQUEST reqMktData {'reqId': 37, 'contract': 2516661781280: 0,CRWD,STK,,0.0,,,SMART,,USD,,,False,,combo:, 'genericTickList': '106', 'snapshot': False, 'regulatorySnapshot': False, 'mktDataOptions': []}
+2025-12-16 14:36:10,951 - INFO - SENDING reqMktData b'\x00\x00\x0021\x0011\x0037\x000\x00CRWD\x00STK\x00\x000.0\x00\x00\x00SMART\x00\x00USD\x00\x00\x000\x00106\x000\x000\x00\x00'
+2025-12-16 14:36:11,487 - INFO - ANSWER marketDataType {'reqId': 37, 'marketDataType': 3}
+2025-12-16 14:36:11,930 - INFO - ANSWER tickReqParams {'tickerId': 37, 'minTick': 0.01, 'bboExchange': '9c0001', 'snapshotPermissions': 4}
+2025-12-16 14:36:12,177 - INFO - REQUEST cancelMktData {'reqId': 37}
+2025-12-16 14:36:12,177 - INFO - ANSWER tickSize {'reqId': 37, 'tickType': 69, 'size': 26}
+2025-12-16 14:36:12,178 - INFO - SENDING cancelMktData b'\x00\x00\x00\x072\x002\x0037\x00'
+2025-12-16 14:36:12,178 - INFO - ANSWER tickSize {'reqId': 37, 'tickType': 70, 'size': 2}
+2025-12-16 14:36:12,178 - INFO - ANSWER tickSize {'reqId': 37, 'tickType': 74, 'size': 31}
+2025-12-16 14:36:12,178 - INFO - ANSWER tickSize {'reqId': 37, 'tickType': 71, 'size': 1}
+2025-12-16 14:36:12,178 - INFO - ANSWER tickString {'reqId': 37, 'tickType': 88, 'value': '1765880174'}
+2025-12-16 14:36:12,678 - INFO - REQUEST reqMarketDataType {'marketDataType': 3}
+2025-12-16 14:36:12,679 - INFO - SENDING reqMarketDataType b'\x00\x00\x00\x0759\x001\x003\x00'
+2025-12-16 14:36:12,679 - INFO - REQUEST reqMktData {'reqId': 38, 'contract': 2516661782240: 0,VRTX,STK,,0.0,,,SMART,,USD,,,False,,combo:, 'genericTickList': '106', 'snapshot': False, 'regulatorySnapshot': False, 'mktDataOptions': []}
+2025-12-16 14:36:12,679 - INFO - SENDING reqMktData b'\x00\x00\x0021\x0011\x0038\x000\x00VRTX\x00STK\x00\x000.0\x00\x00\x00SMART\x00\x00USD\x00\x00\x000\x00106\x000\x000\x00\x00'
+2025-12-16 14:36:13,409 - INFO - ANSWER marketDataType {'reqId': 38, 'marketDataType': 3}
+2025-12-16 14:36:14,263 - INFO - ANSWER tickReqParams {'tickerId': 38, 'minTick': 0.01, 'bboExchange': '9c0001', 'snapshotPermissions': 4}
+2025-12-16 14:36:14,264 - INFO - REQUEST cancelMktData {'reqId': 38}
+2025-12-16 14:36:14,264 - INFO - SENDING cancelMktData b'\x00\x00\x00\x072\x002\x0038\x00'
+2025-12-16 14:36:14,264 - INFO - ANSWER tickSize {'reqId': 38, 'tickType': 69, 'size': 2}
+2025-12-16 14:36:14,264 - INFO - ANSWER tickSize {'reqId': 38, 'tickType': 70, 'size': 4}
+2025-12-16 14:36:14,264 - INFO - ANSWER tickSize {'reqId': 38, 'tickType': 74, 'size': 2}
+2025-12-16 14:36:14,264 - INFO - ANSWER tickSize {'reqId': 38, 'tickType': 71, 'size': 1}
+2025-12-16 14:36:14,264 - INFO - ANSWER tickString {'reqId': 38, 'tickType': 88, 'value': '1765876983'}
+2025-12-16 14:36:14,765 - INFO - REQUEST reqMarketDataType {'marketDataType': 3}
+2025-12-16 14:36:14,765 - INFO - SENDING reqMarketDataType b'\x00\x00\x00\x0759\x001\x003\x00'
+2025-12-16 14:36:14,765 - INFO - REQUEST reqMktData {'reqId': 39, 'contract': 2516661781280: 0,CEG,STK,,0.0,,,SMART,,USD,,,False,,combo:, 'genericTickList': '106', 'snapshot': False, 'regulatorySnapshot': False, 'mktDataOptions': []}
+2025-12-16 14:36:14,766 - INFO - SENDING reqMktData b'\x00\x00\x0011\x0011\x0039\x000\x00CEG\x00STK\x00\x000.0\x00\x00\x00SMART\x00\x00USD\x00\x00\x000\x00106\x000\x000\x00\x00'
+2025-12-16 14:36:15,412 - INFO - ANSWER marketDataType {'reqId': 39, 'marketDataType': 3}
+2025-12-16 14:36:15,881 - INFO - ANSWER tickReqParams {'tickerId': 39, 'minTick': 0.01, 'bboExchange': '9c0001', 'snapshotPermissions': 4}
+2025-12-16 14:36:15,881 - INFO - REQUEST cancelMktData {'reqId': 39}
+2025-12-16 14:36:15,882 - INFO - SENDING cancelMktData b'\x00\x00\x00\x072\x002\x0039\x00'
+2025-12-16 14:36:15,882 - INFO - ANSWER tickSize {'reqId': 39, 'tickType': 69, 'size': 2}
+2025-12-16 14:36:15,882 - INFO - ANSWER tickSize {'reqId': 39, 'tickType': 70, 'size': 5}
+2025-12-16 14:36:15,882 - INFO - ANSWER tickSize {'reqId': 39, 'tickType': 71, 'size': 1}
+2025-12-16 14:36:15,882 - INFO - ANSWER tickString {'reqId': 39, 'tickType': 88, 'value': '1765879248'}
+2025-12-16 14:36:15,883 - INFO - ANSWER tickSize {'reqId': 39, 'tickType': 74, 'size': 4}
+2025-12-16 14:36:16,383 - INFO - REQUEST reqMarketDataType {'marketDataType': 3}
+2025-12-16 14:36:16,383 - INFO - SENDING reqMarketDataType b'\x00\x00\x00\x0759\x001\x003\x00'
+2025-12-16 14:36:16,383 - INFO - REQUEST reqMktData {'reqId': 40, 'contract': 2516661782000: 0,ADP,STK,,0.0,,,SMART,,USD,,,False,,combo:, 'genericTickList': '106', 'snapshot': False, 'regulatorySnapshot': False, 'mktDataOptions': []}
+2025-12-16 14:36:16,383 - INFO - SENDING reqMktData b'\x00\x00\x0011\x0011\x0040\x000\x00ADP\x00STK\x00\x000.0\x00\x00\x00SMART\x00\x00USD\x00\x00\x000\x00106\x000\x000\x00\x00'
+2025-12-16 14:36:16,959 - INFO - ANSWER marketDataType {'reqId': 40, 'marketDataType': 3}
+2025-12-16 14:36:17,427 - INFO - ANSWER tickReqParams {'tickerId': 40, 'minTick': 0.01, 'bboExchange': '9c0001', 'snapshotPermissions': 4}
+2025-12-16 14:36:17,429 - INFO - REQUEST cancelMktData {'reqId': 40}
+2025-12-16 14:36:17,429 - INFO - ANSWER tickSize {'reqId': 40, 'tickType': 69, 'size': 3}
+2025-12-16 14:36:17,430 - INFO - SENDING cancelMktData b'\x00\x00\x00\x072\x002\x0040\x00'
+2025-12-16 14:36:17,430 - INFO - ANSWER tickSize {'reqId': 40, 'tickType': 70, 'size': 1}
+2025-12-16 14:36:17,431 - INFO - ANSWER tickSize {'reqId': 40, 'tickType': 74, 'size': 7}
+2025-12-16 14:36:17,431 - INFO - ANSWER tickSize {'reqId': 40, 'tickType': 71, 'size': 2}
+2025-12-16 14:36:17,431 - INFO - ANSWER tickString {'reqId': 40, 'tickType': 88, 'value': '1765876707'}
+2025-12-16 14:36:17,931 - INFO - REQUEST reqMarketDataType {'marketDataType': 3}
+2025-12-16 14:36:17,932 - INFO - SENDING reqMarketDataType b'\x00\x00\x00\x0759\x001\x003\x00'
+2025-12-16 14:36:17,932 - INFO - REQUEST reqMktData {'reqId': 41, 'contract': 2516661782480: 0,CMCSA,STK,,0.0,,,SMART,,USD,,,False,,combo:, 'genericTickList': '106', 'snapshot': False, 'regulatorySnapshot': False, 'mktDataOptions': []}
+2025-12-16 14:36:17,932 - INFO - SENDING reqMktData b'\x00\x00\x0031\x0011\x0041\x000\x00CMCSA\x00STK\x00\x000.0\x00\x00\x00SMART\x00\x00USD\x00\x00\x000\x00106\x000\x000\x00\x00'
+2025-12-16 14:36:18,461 - INFO - ANSWER marketDataType {'reqId': 41, 'marketDataType': 3}
+2025-12-16 14:36:19,126 - INFO - ANSWER tickReqParams {'tickerId': 41, 'minTick': 0.01, 'bboExchange': '9c0001', 'snapshotPermissions': 4}
+2025-12-16 14:36:19,128 - INFO - REQUEST cancelMktData {'reqId': 41}
+2025-12-16 14:36:19,128 - INFO - ANSWER tickSize {'reqId': 41, 'tickType': 69, 'size': 2}
+2025-12-16 14:36:19,128 - INFO - SENDING cancelMktData b'\x00\x00\x00\x072\x002\x0041\x00'
+2025-12-16 14:36:19,129 - INFO - ANSWER tickSize {'reqId': 41, 'tickType': 70, 'size': 14}
+2025-12-16 14:36:19,129 - INFO - ANSWER tickSize {'reqId': 41, 'tickType': 71, 'size': 1}
+2025-12-16 14:36:19,129 - INFO - ANSWER tickString {'reqId': 41, 'tickType': 88, 'value': '1765879175'}
+2025-12-16 14:36:19,129 - INFO - ANSWER tickSize {'reqId': 41, 'tickType': 74, 'size': 28}
+2025-12-16 14:36:19,630 - INFO - REQUEST reqMarketDataType {'marketDataType': 3}
+2025-12-16 14:36:19,630 - INFO - SENDING reqMarketDataType b'\x00\x00\x00\x0759\x001\x003\x00'
+2025-12-16 14:36:19,630 - INFO - REQUEST reqMktData {'reqId': 42, 'contract': 2516661782240: 0,MELI,STK,,0.0,,,SMART,,USD,,,False,,combo:, 'genericTickList': '106', 'snapshot': False, 'regulatorySnapshot': False, 'mktDataOptions': []}
+2025-12-16 14:36:19,630 - INFO - SENDING reqMktData b'\x00\x00\x0021\x0011\x0042\x000\x00MELI\x00STK\x00\x000.0\x00\x00\x00SMART\x00\x00USD\x00\x00\x000\x00106\x000\x000\x00\x00'
+2025-12-16 14:36:20,169 - INFO - ANSWER marketDataType {'reqId': 42, 'marketDataType': 3}
+2025-12-16 14:36:20,678 - INFO - ANSWER tickReqParams {'tickerId': 42, 'minTick': 0.01, 'bboExchange': '9c0001', 'snapshotPermissions': 4}
+2025-12-16 14:36:20,678 - INFO - REQUEST cancelMktData {'reqId': 42}
+2025-12-16 14:36:20,678 - INFO - ANSWER tickSize {'reqId': 42, 'tickType': 69, 'size': 2}
+2025-12-16 14:36:20,678 - INFO - SENDING cancelMktData b'\x00\x00\x00\x072\x002\x0042\x00'
+2025-12-16 14:36:20,679 - INFO - ANSWER tickSize {'reqId': 42, 'tickType': 70, 'size': 2}
+2025-12-16 14:36:21,179 - INFO - REQUEST reqMarketDataType {'marketDataType': 3}
+2025-12-16 14:36:21,179 - INFO - SENDING reqMarketDataType b'\x00\x00\x00\x0759\x001\x003\x00'
+2025-12-16 14:36:21,179 - INFO - REQUEST reqMktData {'reqId': 43, 'contract': 2516661782240: 0,DASH,STK,,0.0,,,SMART,,USD,,,False,,combo:, 'genericTickList': '106', 'snapshot': False, 'regulatorySnapshot': False, 'mktDataOptions': []}
+2025-12-16 14:36:21,179 - INFO - SENDING reqMktData b'\x00\x00\x0021\x0011\x0043\x000\x00DASH\x00STK\x00\x000.0\x00\x00\x00SMART\x00\x00USD\x00\x00\x000\x00106\x000\x000\x00\x00'
+2025-12-16 14:36:21,862 - INFO - ANSWER marketDataType {'reqId': 43, 'marketDataType': 3}
+2025-12-16 14:36:22,326 - INFO - ANSWER tickReqParams {'tickerId': 43, 'minTick': 0.01, 'bboExchange': '9c0001', 'snapshotPermissions': 4}
+2025-12-16 14:36:22,326 - INFO - REQUEST cancelMktData {'reqId': 43}
+2025-12-16 14:36:22,326 - INFO - SENDING cancelMktData b'\x00\x00\x00\x072\x002\x0043\x00'
+2025-12-16 14:36:22,327 - INFO - ANSWER tickSize {'reqId': 43, 'tickType': 69, 'size': 1}
+2025-12-16 14:36:22,327 - INFO - ANSWER tickSize {'reqId': 43, 'tickType': 70, 'size': 1}
+2025-12-16 14:36:22,327 - INFO - ANSWER tickSize {'reqId': 43, 'tickType': 74, 'size': 2}
+2025-12-16 14:36:22,827 - INFO - REQUEST reqMarketDataType {'marketDataType': 3}
+2025-12-16 14:36:22,828 - INFO - SENDING reqMarketDataType b'\x00\x00\x00\x0759\x001\x003\x00'
+2025-12-16 14:36:22,828 - INFO - REQUEST reqMktData {'reqId': 44, 'contract': 2516661782000: 0,SBUX,STK,,0.0,,,SMART,,USD,,,False,,combo:, 'genericTickList': '106', 'snapshot': False, 'regulatorySnapshot': False, 'mktDataOptions': []}
+2025-12-16 14:36:22,828 - INFO - SENDING reqMktData b'\x00\x00\x0021\x0011\x0044\x000\x00SBUX\x00STK\x00\x000.0\x00\x00\x00SMART\x00\x00USD\x00\x00\x000\x00106\x000\x000\x00\x00'
+2025-12-16 14:36:23,409 - INFO - ANSWER marketDataType {'reqId': 44, 'marketDataType': 3}
+2025-12-16 14:36:23,924 - INFO - ANSWER tickReqParams {'tickerId': 44, 'minTick': 0.01, 'bboExchange': '9c0001', 'snapshotPermissions': 4}
+2025-12-16 14:36:23,926 - INFO - REQUEST cancelMktData {'reqId': 44}
+2025-12-16 14:36:23,926 - INFO - ANSWER tickSize {'reqId': 44, 'tickType': 74, 'size': 9}
+2025-12-16 14:36:23,926 - INFO - SENDING cancelMktData b'\x00\x00\x00\x072\x002\x0044\x00'
+2025-12-16 14:36:23,926 - INFO - ANSWER tickSize {'reqId': 44, 'tickType': 71, 'size': 4}
+2025-12-16 14:36:23,927 - INFO - ANSWER tickString {'reqId': 44, 'tickType': 88, 'value': '1765879283'}
+2025-12-16 14:36:23,927 - INFO - ANSWER tickSize {'reqId': 44, 'tickType': 69, 'size': 2}
+2025-12-16 14:36:23,927 - INFO - ANSWER tickSize {'reqId': 44, 'tickType': 70, 'size': 2}
+2025-12-16 14:36:24,427 - INFO - REQUEST reqMarketDataType {'marketDataType': 3}
+2025-12-16 14:36:24,428 - INFO - SENDING reqMarketDataType b'\x00\x00\x00\x0759\x001\x003\x00'
+2025-12-16 14:36:24,428 - INFO - REQUEST reqMktData {'reqId': 45, 'contract': 2516661782720: 0,CDNS,STK,,0.0,,,SMART,,USD,,,False,,combo:, 'genericTickList': '106', 'snapshot': False, 'regulatorySnapshot': False, 'mktDataOptions': []}
+2025-12-16 14:36:24,428 - INFO - SENDING reqMktData b'\x00\x00\x0021\x0011\x0045\x000\x00CDNS\x00STK\x00\x000.0\x00\x00\x00SMART\x00\x00USD\x00\x00\x000\x00106\x000\x000\x00\x00'
+2025-12-16 14:36:25,061 - INFO - ANSWER marketDataType {'reqId': 45, 'marketDataType': 3}
+2025-12-16 14:36:25,523 - INFO - ANSWER tickReqParams {'tickerId': 45, 'minTick': 0.01, 'bboExchange': '9c0001', 'snapshotPermissions': 4}
+2025-12-16 14:36:25,524 - INFO - REQUEST cancelMktData {'reqId': 45}
+2025-12-16 14:36:25,524 - INFO - SENDING cancelMktData b'\x00\x00\x00\x072\x002\x0045\x00'
+2025-12-16 14:36:25,524 - INFO - ANSWER tickSize {'reqId': 45, 'tickType': 71, 'size': 0}
+2025-12-16 14:36:25,525 - INFO - ANSWER tickSize {'reqId': 45, 'tickType': 74, 'size': 0}
+2025-12-16 14:36:25,525 - INFO - ANSWER tickSize {'reqId': 45, 'tickType': 69, 'size': 1}
+2025-12-16 14:36:25,526 - INFO - ANSWER tickSize {'reqId': 45, 'tickType': 70, 'size': 4}
+2025-12-16 14:36:26,026 - INFO - REQUEST reqMarketDataType {'marketDataType': 3}
+2025-12-16 14:36:26,026 - INFO - SENDING reqMarketDataType b'\x00\x00\x00\x0759\x001\x003\x00'
+2025-12-16 14:36:26,026 - INFO - REQUEST reqMktData {'reqId': 46, 'contract': 2516661782480: 0,SNPS,STK,,0.0,,,SMART,,USD,,,False,,combo:, 'genericTickList': '106', 'snapshot': False, 'regulatorySnapshot': False, 'mktDataOptions': []}
+2025-12-16 14:36:26,027 - INFO - SENDING reqMktData b'\x00\x00\x0021\x0011\x0046\x000\x00SNPS\x00STK\x00\x000.0\x00\x00\x00SMART\x00\x00USD\x00\x00\x000\x00106\x000\x000\x00\x00'
+2025-12-16 14:36:26,658 - INFO - ANSWER marketDataType {'reqId': 46, 'marketDataType': 3}
+2025-12-16 14:36:27,160 - INFO - ANSWER tickReqParams {'tickerId': 46, 'minTick': 0.01, 'bboExchange': '9c0001', 'snapshotPermissions': 4}
+2025-12-16 14:36:27,160 - INFO - REQUEST cancelMktData {'reqId': 46}
+2025-12-16 14:36:27,160 - INFO - ANSWER tickSize {'reqId': 46, 'tickType': 69, 'size': 1}
+2025-12-16 14:36:27,161 - INFO - SENDING cancelMktData b'\x00\x00\x00\x072\x002\x0046\x00'
+2025-12-16 14:36:27,161 - INFO - ANSWER tickSize {'reqId': 46, 'tickType': 70, 'size': 1}
+2025-12-16 14:36:27,161 - INFO - ANSWER tickSize {'reqId': 46, 'tickType': 71, 'size': 6}
+2025-12-16 14:36:27,161 - INFO - ANSWER tickString {'reqId': 46, 'tickType': 88, 'value': '1765879041'}
+2025-12-16 14:36:27,161 - INFO - ANSWER tickSize {'reqId': 46, 'tickType': 74, 'size': 30}
+2025-12-16 14:36:27,662 - INFO - REQUEST reqMarketDataType {'marketDataType': 3}
+2025-12-16 14:36:27,662 - INFO - SENDING reqMarketDataType b'\x00\x00\x00\x0759\x001\x003\x00'
+2025-12-16 14:36:27,662 - INFO - REQUEST reqMktData {'reqId': 47, 'contract': 2516661781280: 0,MAR,STK,,0.0,,,SMART,,USD,,,False,,combo:, 'genericTickList': '106', 'snapshot': False, 'regulatorySnapshot': False, 'mktDataOptions': []}
+2025-12-16 14:36:27,663 - INFO - SENDING reqMktData b'\x00\x00\x0011\x0011\x0047\x000\x00MAR\x00STK\x00\x000.0\x00\x00\x00SMART\x00\x00USD\x00\x00\x000\x00106\x000\x000\x00\x00'
+2025-12-16 14:36:28,255 - INFO - ANSWER marketDataType {'reqId': 47, 'marketDataType': 3}
+2025-12-16 14:36:28,715 - INFO - ANSWER tickReqParams {'tickerId': 47, 'minTick': 0.01, 'bboExchange': '9c0001', 'snapshotPermissions': 4}
+2025-12-16 14:36:28,716 - INFO - REQUEST cancelMktData {'reqId': 47}
+2025-12-16 14:36:28,716 - INFO - SENDING cancelMktData b'\x00\x00\x00\x072\x002\x0047\x00'
+2025-12-16 14:36:28,716 - INFO - ANSWER tickSize {'reqId': 47, 'tickType': 74, 'size': 0}
+2025-12-16 14:36:28,716 - INFO - ANSWER tickSize {'reqId': 47, 'tickType': 69, 'size': 1}
+2025-12-16 14:36:28,717 - INFO - ANSWER tickSize {'reqId': 47, 'tickType': 70, 'size': 1}
+2025-12-16 14:36:29,217 - INFO - REQUEST reqMarketDataType {'marketDataType': 3}
+2025-12-16 14:36:29,218 - INFO - SENDING reqMarketDataType b'\x00\x00\x00\x0759\x001\x003\x00'
+2025-12-16 14:36:29,218 - INFO - REQUEST reqMktData {'reqId': 48, 'contract': 2516661782000: 0,ABNB,STK,,0.0,,,SMART,,USD,,,False,,combo:, 'genericTickList': '106', 'snapshot': False, 'regulatorySnapshot': False, 'mktDataOptions': []}
+2025-12-16 14:36:29,219 - INFO - SENDING reqMktData b'\x00\x00\x0021\x0011\x0048\x000\x00ABNB\x00STK\x00\x000.0\x00\x00\x00SMART\x00\x00USD\x00\x00\x000\x00106\x000\x000\x00\x00'
+2025-12-16 14:36:29,645 - INFO - ANSWER marketDataType {'reqId': 48, 'marketDataType': 3}
+2025-12-16 14:36:30,149 - INFO - ANSWER tickReqParams {'tickerId': 48, 'minTick': 0.01, 'bboExchange': '9c0001', 'snapshotPermissions': 4}
+2025-12-16 14:36:30,150 - INFO - REQUEST cancelMktData {'reqId': 48}
+2025-12-16 14:36:30,150 - INFO - SENDING cancelMktData b'\x00\x00\x00\x072\x002\x0048\x00'
+2025-12-16 14:36:30,150 - INFO - ANSWER tickSize {'reqId': 48, 'tickType': 69, 'size': 1}
+2025-12-16 14:36:30,150 - INFO - ANSWER tickSize {'reqId': 48, 'tickType': 70, 'size': 1}
+2025-12-16 14:36:30,150 - INFO - ANSWER tickSize {'reqId': 48, 'tickType': 74, 'size': 20}
+2025-12-16 14:36:30,150 - INFO - ANSWER tickSize {'reqId': 48, 'tickType': 71, 'size': 1}
+2025-12-16 14:36:30,151 - INFO - ANSWER tickString {'reqId': 48, 'tickType': 88, 'value': '1765879785'}
+2025-12-16 14:36:30,651 - INFO - REQUEST reqMarketDataType {'marketDataType': 3}
+2025-12-16 14:36:30,651 - INFO - SENDING reqMarketDataType b'\x00\x00\x00\x0759\x001\x003\x00'
+2025-12-16 14:36:30,652 - INFO - REQUEST reqMktData {'reqId': 49, 'contract': 2516661782000: 0,ORLY,STK,,0.0,,,SMART,,USD,,,False,,combo:, 'genericTickList': '106', 'snapshot': False, 'regulatorySnapshot': False, 'mktDataOptions': []}
+2025-12-16 14:36:30,653 - INFO - SENDING reqMktData b'\x00\x00\x0021\x0011\x0049\x000\x00ORLY\x00STK\x00\x000.0\x00\x00\x00SMART\x00\x00USD\x00\x00\x000\x00106\x000\x000\x00\x00'
+2025-12-16 14:36:31,101 - INFO - ANSWER marketDataType {'reqId': 49, 'marketDataType': 3}
+2025-12-16 14:36:31,767 - INFO - ANSWER tickReqParams {'tickerId': 49, 'minTick': 0.01, 'bboExchange': '9c0001', 'snapshotPermissions': 4}
+2025-12-16 14:36:31,767 - INFO - REQUEST cancelMktData {'reqId': 49}
+2025-12-16 14:36:31,767 - INFO - ANSWER tickSize {'reqId': 49, 'tickType': 69, 'size': 1}
+2025-12-16 14:36:31,768 - INFO - SENDING cancelMktData b'\x00\x00\x00\x072\x002\x0049\x00'
+2025-12-16 14:36:31,768 - INFO - ANSWER tickSize {'reqId': 49, 'tickType': 70, 'size': 1}
+2025-12-16 14:36:31,768 - INFO - ANSWER tickSize {'reqId': 49, 'tickType': 74, 'size': 0}
+2025-12-16 14:36:32,269 - INFO - REQUEST reqMarketDataType {'marketDataType': 3}
+2025-12-16 14:36:32,269 - INFO - SENDING reqMarketDataType b'\x00\x00\x00\x0759\x001\x003\x00'
+2025-12-16 14:36:32,269 - INFO - REQUEST reqMktData {'reqId': 50, 'contract': 2516661782720: 0,REGN,STK,,0.0,,,SMART,,USD,,,False,,combo:, 'genericTickList': '106', 'snapshot': False, 'regulatorySnapshot': False, 'mktDataOptions': []}
+2025-12-16 14:36:32,269 - INFO - SENDING reqMktData b'\x00\x00\x0021\x0011\x0050\x000\x00REGN\x00STK\x00\x000.0\x00\x00\x00SMART\x00\x00USD\x00\x00\x000\x00106\x000\x000\x00\x00'
+2025-12-16 14:36:33,001 - INFO - ANSWER marketDataType {'reqId': 50, 'marketDataType': 3}
+2025-12-16 14:36:33,466 - INFO - ANSWER tickReqParams {'tickerId': 50, 'minTick': 0.01, 'bboExchange': '9c0001', 'snapshotPermissions': 4}
+2025-12-16 14:36:33,467 - INFO - REQUEST cancelMktData {'reqId': 50}
+2025-12-16 14:36:33,467 - INFO - SENDING cancelMktData b'\x00\x00\x00\x072\x002\x0050\x00'
+2025-12-16 14:36:33,468 - INFO - ANSWER tickSize {'reqId': 50, 'tickType': 74, 'size': 0}
+2025-12-16 14:36:33,468 - INFO - ANSWER tickSize {'reqId': 50, 'tickType': 69, 'size': 1}
+2025-12-16 14:36:33,468 - INFO - ANSWER tickSize {'reqId': 50, 'tickType': 70, 'size': 2}
+2025-12-16 14:36:33,969 - INFO - REQUEST reqMarketDataType {'marketDataType': 3}
+2025-12-16 14:36:33,969 - INFO - SENDING reqMarketDataType b'\x00\x00\x00\x0759\x001\x003\x00'
+2025-12-16 14:36:33,969 - INFO - REQUEST reqMktData {'reqId': 51, 'contract': 2516661782480: 0,CTAS,STK,,0.0,,,SMART,,USD,,,False,,combo:, 'genericTickList': '106', 'snapshot': False, 'regulatorySnapshot': False, 'mktDataOptions': []}
+2025-12-16 14:36:33,970 - INFO - SENDING reqMktData b'\x00\x00\x0021\x0011\x0051\x000\x00CTAS\x00STK\x00\x000.0\x00\x00\x00SMART\x00\x00USD\x00\x00\x000\x00106\x000\x000\x00\x00'
+2025-12-16 14:36:34,502 - INFO - ANSWER marketDataType {'reqId': 51, 'marketDataType': 3}
+2025-12-16 14:36:34,958 - INFO - ANSWER tickReqParams {'tickerId': 51, 'minTick': 0.01, 'bboExchange': '9c0001', 'snapshotPermissions': 4}
+2025-12-16 14:36:34,959 - INFO - REQUEST cancelMktData {'reqId': 51}
+2025-12-16 14:36:34,960 - INFO - ANSWER tickSize {'reqId': 51, 'tickType': 69, 'size': 5}
+2025-12-16 14:36:34,960 - INFO - SENDING cancelMktData b'\x00\x00\x00\x072\x002\x0051\x00'
+2025-12-16 14:36:34,960 - INFO - ANSWER tickSize {'reqId': 51, 'tickType': 70, 'size': 1}
+2025-12-16 14:36:34,961 - INFO - ANSWER tickSize {'reqId': 51, 'tickType': 74, 'size': 0}
+2025-12-16 14:36:35,461 - INFO - REQUEST reqMarketDataType {'marketDataType': 3}
+2025-12-16 14:36:35,462 - INFO - SENDING reqMarketDataType b'\x00\x00\x00\x0759\x001\x003\x00'
+2025-12-16 14:36:35,462 - INFO - REQUEST reqMktData {'reqId': 52, 'contract': 2516661782240: 0,WBD,STK,,0.0,,,SMART,,USD,,,False,,combo:, 'genericTickList': '106', 'snapshot': False, 'regulatorySnapshot': False, 'mktDataOptions': []}
+2025-12-16 14:36:35,462 - INFO - SENDING reqMktData b'\x00\x00\x0011\x0011\x0052\x000\x00WBD\x00STK\x00\x000.0\x00\x00\x00SMART\x00\x00USD\x00\x00\x000\x00106\x000\x000\x00\x00'
+2025-12-16 14:36:36,192 - INFO - ANSWER marketDataType {'reqId': 52, 'marketDataType': 3}
+2025-12-16 14:36:36,650 - INFO - ANSWER tickReqParams {'tickerId': 52, 'minTick': 0.01, 'bboExchange': '9c0001', 'snapshotPermissions': 4}
+2025-12-16 14:36:36,650 - INFO - REQUEST cancelMktData {'reqId': 52}
+2025-12-16 14:36:36,650 - INFO - SENDING cancelMktData b'\x00\x00\x00\x072\x002\x0052\x00'
+2025-12-16 14:36:36,651 - INFO - ANSWER tickSize {'reqId': 52, 'tickType': 69, 'size': 2}
+2025-12-16 14:36:36,651 - INFO - ANSWER tickSize {'reqId': 52, 'tickType': 70, 'size': 12}
+2025-12-16 14:36:36,651 - INFO - ANSWER tickSize {'reqId': 52, 'tickType': 71, 'size': 1}
+2025-12-16 14:36:36,651 - INFO - ANSWER tickString {'reqId': 52, 'tickType': 88, 'value': '1765880117'}
+2025-12-16 14:36:36,651 - INFO - ANSWER tickSize {'reqId': 52, 'tickType': 74, 'size': 11}
+2025-12-16 14:36:37,152 - INFO - Got IV for 50 components
+2025-12-16 14:36:37,152 - INFO - Generating trading signal...
+2025-12-16 14:36:37,157 - INFO - Signal: NO_TRADE
+2025-12-16 14:36:37,157 - INFO - Implied Correlation: 0.25320744545427193
+2025-12-16 14:36:37,157 - INFO - Z-Score: -0.043359006163836006
+2025-12-16 14:36:37,158 - INFO - Signal saved to signals\signal_20251216.json
+2025-12-16 14:36:37,162 - INFO - Signal history updated: 1 total signals
+2025-12-16 14:36:37,177 - INFO - No actionable signal - no alert sent
+2025-12-16 14:36:37,177 - INFO - disconnecting
+2025-12-16 14:36:37,177 - INFO - ANSWER connectionClosed {}
+2025-12-16 14:36:37,178 - INFO - Disconnected from IBKR
+2025-12-16 14:36:37,179 - INFO - No actionable signal - no trade executed

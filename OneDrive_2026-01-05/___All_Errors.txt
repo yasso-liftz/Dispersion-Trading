@@ -1,0 +1,13 @@
+CorrelationId: 1fa0d43d-3f64-4456-8364-e6517eb48a50
+UTC DateTime: 01/05/2026 18:26:30
+
+The following files/folders have not been downloaded
+0. Dispersion Trading/dispersion_live/logs/trader_20251216.log
+1. Dispersion Trading/dispersion_live/logs/trader_20251217.log
+2. Dispersion Trading/dispersion_live/logs/trader_20251218.log
+3. Dispersion Trading/dispersion_live/logs/trader_20251219.log
+4. Dispersion Trading/dispersion_live/logs/trader_20251222.log
+5. Dispersion Trading/dispersion_live/logs/trader_20251226.log
+6. Dispersion Trading/dispersion_live/logs/trader_20251229.log
+7. Dispersion Trading/dispersion_live/logs/trader_20251230.log
+8. Dispersion Trading/dispersion_live_backup/logs/trader_20251216.log

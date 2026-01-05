@@ -1,0 +1,10 @@
+{
+  "timestamp": "2025-12-16 14:36:37.157443",
+  "date": "20251216",
+  "signal": "NO_TRADE",
+  "reason": "Z-score within threshold (|-0.04| < 1.5)",
+  "impl_corr": 0.25320744545427193,
+  "z_score": -0.043359006163836006,
+  "ndx_iv": 16.5,
+  "num_components": 50
+}
